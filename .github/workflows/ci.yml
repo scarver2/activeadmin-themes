@@ -16,6 +16,7 @@ jobs:
         ruby: ["4.0", "4.1.0"]
     env:
       MISE_RUBY_VERSION: ${{ matrix.ruby }}
+      BUNDLE_FROZEN: "true"
     steps:
       - uses: actions/checkout@v5
       - uses: jdx/mise-action@v3
@@ -23,10 +24,6 @@ jobs:
         with:
           node-version: "24"
           cache: npm
-      - uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
-        with:
-          bundler-cache: true
-          ruby-version: ${{ matrix.ruby }}
       - name: Verify the test runtime selected by mise
         run: |
           mise exec -- ruby -e '
@@ -36,6 +33,10 @@ jobs:
               actual == expected || (expected == "4.0" && actual.start_with?("4.0."))
             puts actual
           '
+      - name: Install the frozen bundle with the test interpreter
+        run: |
+          mise exec -- gem install bundler --version 4.1.4 --no-document
+          mise exec -- bundle _4.1.4_ install
       - run: npm ci
       - run: bin/build-host
       - run: bin/ci
