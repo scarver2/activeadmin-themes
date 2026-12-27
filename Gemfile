@@ -23,3 +23,6 @@ gem "rubocop-rake", "~> 0.7"
 gem "rubocop-rspec", "~> 3.7"
 gem "simplecov", "~> 1.3.3"
 gem "sqlite3", "~> 2.9"
+
+# RDoc security advisory GHSA-r7hm-9qmr-qfh4, development bundle only.
+gem "rdoc", ">= 8.2.0", "< 9"
