@@ -5,6 +5,8 @@
 The internal host tests the gem against ActiveAdmin 4.0.0.beta22, Rails
 8.1.4.1, Ruby 4.1.0 and Tailwind CSS 4.3.3. It has no dependency on Rodeo
 or ActiveAdmin React. It is local test infrastructure, not a deployable demo.
+The test-host bundle locks Ransack 6.1.3 for its Rails 8.1 stack. The gemspec
+continues to declare the published gem's Ruby and ActiveAdmin requirements.
 
 Run `bin/setup`, `mise exec -- npm ci`, `bin/build-host`, then `bin/host`.
 Open http://127.0.0.1:4317/login and use the synthetic password `demo`.

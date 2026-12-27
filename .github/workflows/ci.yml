@@ -10,6 +10,12 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ruby: ["4.0", "4.1.0"]
+    env:
+      MISE_RUBY_VERSION: ${{ matrix.ruby }}
     steps:
       - uses: actions/checkout@v5
       - uses: jdx/mise-action@v3
@@ -20,7 +26,16 @@ jobs:
       - uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
         with:
           bundler-cache: true
-          ruby-version: "4.1.0"
+          ruby-version: ${{ matrix.ruby }}
+      - name: Verify the test runtime selected by mise
+        run: |
+          mise exec -- ruby -e '
+            expected = ENV.fetch("MISE_RUBY_VERSION")
+            actual = RUBY_VERSION
+            abort "Expected Ruby #{expected}, found #{actual}" unless
+              actual == expected || (expected == "4.0" && actual.start_with?("4.0."))
+            puts actual
+          '
       - run: npm ci
       - run: bin/build-host
       - run: bin/ci
