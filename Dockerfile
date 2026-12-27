@@ -7,7 +7,7 @@ ENV MISE_TRUSTED_CONFIG_PATHS=/theme MISE_YES=1 BUNDLE_FROZEN=true
 COPY . .
 # Mise bootstraps the pinned tools and existing build scripts only.
 RUN mise use --global ruby@4.1.0 node@24 \
-    && mise exec ruby@4.1.0 node@24 -- gem install bundler -v 4.0.20 --no-document \
+    && mise exec ruby@4.1.0 node@24 -- gem install bundler -v 4.1.4 --no-document \
     && mise exec ruby@4.1.0 node@24 -- bundle install \
     && mise exec ruby@4.1.0 node@24 -- npm ci \
     && mise exec ruby@4.1.0 node@24 -- bin/build-host \

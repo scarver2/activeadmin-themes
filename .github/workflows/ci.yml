@@ -24,3 +24,14 @@ jobs:
       - run: npm ci
       - run: bin/build-host
       - run: bin/ci
+  verification-image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Build the synthetic verification image
+        run: docker build --tag activeadmin-themes-verification .
+      - name: Verify built host assets offline
+        run: docker run --rm --network none activeadmin-themes-verification
