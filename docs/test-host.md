@@ -3,7 +3,7 @@
 # Synthetic Test Host
 
 The internal host tests the gem against ActiveAdmin 4.0.0.beta22, Rails
-8.1.3.1, Ruby 4.0.5 and Tailwind CSS 4.3.3. It has no dependency on Rodeo
+8.1.3.1, Ruby 4.1.0 and Tailwind CSS 4.3.3. It has no dependency on Rodeo
 or ActiveAdmin React. It is local test infrastructure, not a deployable demo.
 
 Run `bin/setup`, `mise exec -- npm ci`, `bin/build-host`, then `bin/host`.
