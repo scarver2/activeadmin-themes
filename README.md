@@ -6,6 +6,8 @@ The [Classic Macintosh studies](docs/classic-macintosh.md) add two separately in
 
 Explicit, inspectable visual theme recipes for ActiveAdmin 4.
 
+Install the [Atari ST GEM study](docs/atari-st.md) with the `atari_st` recipe key.
+
 ## Status
 
 Requiring `activeadmin-themes` does **not** restyle a Rails application. Hosts explicitly install a recipe, own the resulting CSS file, and add its import to their existing Tailwind entrypoint.

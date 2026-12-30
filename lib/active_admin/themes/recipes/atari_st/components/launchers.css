@@ -1,0 +1,39 @@
+/* lib/active_admin/themes/recipes/atari_st/components/launchers.css */
+body[data-activeadmin-theme="atari_st"] .atari-st-launcher-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  padding-block: 0.4rem;
+  & p { color: white; text-align: center; font-size: 0.8rem; font-weight: bold; }
+}
+body[data-activeadmin-theme="atari_st"] .atari-st-launcher {
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  & span { padding: 0.05rem 0.25rem; background: var(--atari-st-paper); }
+  & .atari-st-launcher-art {
+    position: relative;
+    display: block;
+    width: 2.75rem;
+    height: 2.25rem;
+    border: 2px solid var(--atari-st-ink);
+    box-shadow: 2px 2px var(--atari-st-ink);
+  }
+  & .atari-st-launcher-art::before,
+  & .atari-st-launcher-art::after { content: ""; position: absolute; }
+}
+
+body[data-activeadmin-theme="atari_st"] .atari-st-launcher .atari-st-launcher-art {
+  background: linear-gradient(135deg, white 0 70%, var(--atari-st-band) 70%);
+  &::before { inset: 12% 10% 40%; background: white; border: 2px solid; }
+  &::after { bottom: 3px; right: 4px; width: 6px; height: 4px; background: currentColor; }
+}
+body[data-activeadmin-theme="atari_st"] .atari-st-launcher:nth-child(2) .atari-st-launcher-art {
+  height: 1.8rem;
+  &::before { inset: -0.5rem auto auto -2px; width: 50%; height: 0.5rem; border-bottom: 0; }
+  &::after { display: none; }
+}
+body[data-activeadmin-theme="atari_st"] .atari-st-launcher-group p { background: var(--atari-st-ink); padding: 0.2rem; }
