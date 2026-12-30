@@ -1,0 +1,42 @@
+/* lib/active_admin/themes/recipes/macintosh_color/components/windows.css */
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-window {
+  min-width: 0;
+  background: var(--macintosh-color-paper);
+  border: 1px solid var(--macintosh-color-ink);
+  box-shadow: 2px 2px var(--macintosh-color-ink);
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-window-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  padding: 0.25rem 0.5rem;
+  border-bottom: 1px solid var(--macintosh-color-ink);
+  &::before, &::after {
+    content: "";
+    flex: 1;
+    height: 0.8125rem;
+    background: repeating-linear-gradient(var(--macintosh-color-ink) 0 1px, transparent 1px 2px);
+  }
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-window-content { padding: 0.85rem; }
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-window-actions { margin-block-start: 0.75rem; text-align: end; }
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-wide-window { grid-column: 1 / -1; }
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-side-window .macintosh-color-window-content { padding: 1rem; }
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-window-header {
+  background: var(--macintosh-color-face);
+  box-shadow: inset 1px 1px white, inset -1px -1px var(--macintosh-color-edge);
+  &::before, &::after {
+    background: repeating-linear-gradient(#838394 0 1px, white 1px 2px, transparent 2px 3px);
+  }
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-side-window {
+  border-color: var(--macintosh-color-edge);
+  background: var(--macintosh-color-face);
+  box-shadow: 1px 1px var(--macintosh-color-edge), inset 1px 1px white;
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-primary-window .macintosh-color-window-header span {
+  border-inline: 3px double var(--macintosh-color-selected);
+  padding-inline: 0.6rem;
+}

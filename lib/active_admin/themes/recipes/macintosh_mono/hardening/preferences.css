@@ -1,0 +1,10 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/hardening/preferences.css */
+@media (prefers-reduced-motion: reduce) {
+  body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-workspace * { transition: none; animation: none; scroll-behavior: auto; }
+}
+@media (forced-colors: active) {
+  body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-workspace { background: Canvas; color: CanvasText; }
+  body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-workspace :focus-visible { outline: 3px solid Highlight; }
+  body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-data-table tbody tr:focus-within { outline: 2px solid Highlight; }
+  body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-actions .macintosh-mono-primary-action { border: 3px double ButtonText; }
+}

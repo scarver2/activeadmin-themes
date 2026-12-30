@@ -1,0 +1,10 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/foundation/tokens.css */
+body[data-activeadmin-theme="macintosh_mono"] {
+  --macintosh-mono-desk: #fff;
+  --macintosh-mono-paper: #fff;
+  --macintosh-mono-ink: #000;
+  --macintosh-mono-selected: #000;
+  --macintosh-mono-highlight: #fff;
+  --macintosh-mono-edge: #000;
+  --macintosh-mono-face: #fff;
+}

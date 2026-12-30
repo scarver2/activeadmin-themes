@@ -1,0 +1,24 @@
+/* lib/active_admin/themes/recipes/macintosh_color/components/launchers.css */
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-launcher-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  justify-content: flex-start;
+  & p { background: var(--macintosh-color-paper); padding: 0.2rem 0.4rem; font-size: 0.75rem; }
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-launcher {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  & span { background: var(--macintosh-color-paper); padding-inline: 0.25rem; }
+  & .macintosh-color-launcher-art {
+    width: 1.65rem;
+    height: 2rem;
+    border: 2px solid var(--macintosh-color-ink);
+    box-shadow: 2px 2px var(--macintosh-color-ink);
+    background: repeating-linear-gradient(var(--macintosh-color-edge) 0 1px, transparent 1px 4px) content-box, var(--macintosh-color-paper);
+    padding: 0.35rem 0.2rem;
+  }
+}

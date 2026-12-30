@@ -1,0 +1,17 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/components/navigation.css */
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-screen-header, body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-navigation, body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.35rem 0.85rem;
+  background: var(--macintosh-mono-paper);
+  border-bottom: 1px solid var(--macintosh-mono-ink);
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-screen-header, body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-footer { justify-content: space-between; font-size: 0.8125rem; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-navigation {
+  gap: 0;
+  font-weight: 650;
+  & a { padding: 0.35rem 0.65rem; text-decoration: none; }
+  & a:hover, & a:focus-visible { background: var(--macintosh-mono-selected); color: var(--macintosh-mono-highlight); }
+}

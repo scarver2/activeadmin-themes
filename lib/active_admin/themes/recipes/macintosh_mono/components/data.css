@@ -1,0 +1,20 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/components/data.css */
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-data-region {
+  overflow-x: auto;
+  border: 1px solid var(--macintosh-mono-ink);
+  background: var(--macintosh-mono-paper);
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-data-table {
+  width: 100%;
+  min-width: 30rem;
+  border-collapse: collapse;
+  text-align: start;
+  font-size: 0.875rem;
+  & caption { padding: 0.35rem; font-size: 0.8125rem; }
+  & th, & td { padding: 0.28rem 0.5rem; text-align: start; }
+  & thead { background: var(--macintosh-mono-face); border-block: 1px solid var(--macintosh-mono-ink); }
+  & thead th + th { border-left: 1px solid var(--macintosh-mono-edge); }
+  & tbody tr:focus-within, & tbody tr:hover { background: var(--macintosh-mono-selected); color: var(--macintosh-mono-highlight); }
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-status { font-size: 0.8125rem; padding-bottom: 0.5rem; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-status-tag { border: 1px solid currentColor; padding-inline: 0.35rem; }
