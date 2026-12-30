@@ -6,8 +6,6 @@ The [Classic Macintosh studies](docs/classic-macintosh.md) add two separately in
 
 Explicit, inspectable visual theme recipes for ActiveAdmin 4.
 
-Install the [Atari ST GEM study](docs/atari-st.md) with the `atari_st` recipe key.
-
 ## Status
 
 Requiring `activeadmin-themes` does **not** restyle a Rails application. Hosts explicitly install a recipe, own the resulting CSS file, and add its import to their existing Tailwind entrypoint.
@@ -46,6 +44,8 @@ The catalog also includes `:texas_bluebonnet`, the first full theme built on the
 `:mercury_flight` translates Sheriff's preserved Mercury Flight campaign-operations theme into an original oxblood, paper, charcoal, and signal-coral composition. It preserves compact navigation, dense campaign data, contextual tools, and direct actions without redistributing the reference corpus's images, fonts, icon font, source, markup, names, data, or behavior.
 
 [`:c64_geos`](docs/c64-geos.md) frames a folded directory with a cyan command strip and a right-hand device column.
+
+[`:atari_st`](docs/atari-st.md) pairs a green desktop with monospaced lists and diamond window rails.
 
 ```bash
 bundle exec rake 'activeadmin_themes:install[texas_bluebonnet,app/assets/stylesheets/active_admin.css]'
