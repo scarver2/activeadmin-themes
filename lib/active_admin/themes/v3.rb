@@ -31,7 +31,7 @@ module ActiveAdmin
           name: "ActiveAdmin V3",
           description: "AA3.5-inspired visual discipline on ActiveAdmin 4's modern foundation.",
           active_admin_requirement: [">= 4.0.0.beta22", "< 5"],
-          recipe_version: "2",
+          recipe_version: "3",
           skin: SKIN,
           composition: COMPOSITION
         )

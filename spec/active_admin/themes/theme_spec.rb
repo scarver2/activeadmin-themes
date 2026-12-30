@@ -28,7 +28,7 @@ RSpec.describe ActiveAdmin::Themes::Theme do
   end
 
   it "normalizes immutable theme metadata" do
-    expect([theme.key, theme.name, theme.recipe_version]).to eq([:v3, "ActiveAdmin V3", "2"])
+    expect([theme.key, theme.name, theme.recipe_version]).to eq([:v3, "ActiveAdmin V3", "3"])
     expect([theme.skin, theme.composition]).to eq([ActiveAdmin::Themes::V3::SKIN, ActiveAdmin::Themes::V3::COMPOSITION])
     expect(theme).to be_frozen
   end
