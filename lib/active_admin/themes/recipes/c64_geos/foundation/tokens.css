@@ -1,0 +1,11 @@
+/* lib/active_admin/themes/recipes/c64_geos/foundation/tokens.css */
+body[data-activeadmin-theme="c64_geos"] {
+  --c64-geos-desk: #34327c;
+  --c64-geos-ink: #13132e;
+  --c64-geos-edge: #171747;
+  --c64-geos-paper: #fffef6;
+  --c64-geos-band: #a1f2ed;
+  --c64-geos-select: #39339d;
+  --c64-geos-focus: #9a260c;
+  --c64-geos-type: "Lucida Grande", Verdana, sans-serif;
+}

@@ -11,6 +11,7 @@
 - [V3 acceptance ledger](acceptance-ledger.md)
 - [V3 beta24 browser review](evidence/v3-beta24/README.md)
 - [Theme composition architecture](theme-compositions.md)
+- [Commodore 64 GEOS study](c64-geos.md)
 - [Workbench 1.3 theme provenance](workbench-13.md)
 - [Workbench 2.x theme provenance](workbench-2.md)
 - [Workbench 3.x theme provenance](workbench-3.md)

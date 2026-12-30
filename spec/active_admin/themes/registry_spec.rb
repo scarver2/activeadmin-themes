@@ -10,7 +10,7 @@ RSpec.describe ActiveAdmin::Themes::Registry do
   let(:theme) { ActiveAdmin::Themes::V3.theme }
   let(:catalog_keys) do
     %w[
-      v3 texas_bluebonnet workbench_13 workbench_2 workbench_3 mui amigaos_4 aros_zune haiku_beta6
+      v3 texas_bluebonnet workbench_13 workbench_2 workbench_3 mui amigaos_4 aros_zune haiku_beta6 c64_geos
       video_toaster_4000 mercury_flight macintosh_mono macintosh_color atari_st
     ]
   end

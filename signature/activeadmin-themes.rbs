@@ -114,6 +114,16 @@ module ActiveAdmin
         def self.source: () -> String
       end
 
+      module C64Geos
+        SKIN_PARTS: Array[String]
+        COMPOSITION_PARTS: Array[String]
+        PARTS: Array[String]
+        SKIN_MANIFEST: StylesheetManifest
+        COMPOSITION_MANIFEST: StylesheetManifest
+
+        def self.source: () -> String
+      end
+
       module HaikuBeta6
         SKIN_PARTS: Array[String]
         COMPOSITION_PARTS: Array[String]
@@ -216,6 +226,14 @@ module ActiveAdmin
     end
 
     module AROSZune
+      SLOTS: Hash[Symbol, String]
+      SKIN: Skin
+      COMPOSITION: Composition
+
+      def self.theme: () -> Theme
+    end
+
+    module C64Geos
       SLOTS: Hash[Symbol, String]
       SKIN: Skin
       COMPOSITION: Composition

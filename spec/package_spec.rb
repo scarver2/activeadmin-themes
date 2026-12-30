@@ -56,6 +56,7 @@ RSpec.describe "Built recipe package" do
       components/navigation components/launchers components/windows components/data components/forms
       surfaces/workspace hardening/responsive hardening/preferences
     ].map { |part| "lib/active_admin/themes/recipes/haiku_beta6/#{part}.css" }
+    c64_geos = haiku_beta6.map { |path| path.sub("haiku_beta6", "c64_geos") }
     video_toaster = %w[
       foundation/tokens foundation/base
       components/navigation components/launchers components/windows components/data components/forms
@@ -70,7 +71,7 @@ RSpec.describe "Built recipe package" do
     macintosh = %w[macintosh_mono macintosh_color].flat_map do |key|
       haiku_beta6.map { |path| path.sub("haiku_beta6", key) }
     end
-    v3 + bluebonnet + workbench + workbench2 + workbench3 + mui + amigaos4 + aros_zune + haiku_beta6 +
+    v3 + bluebonnet + workbench + workbench2 + workbench3 + mui + amigaos4 + aros_zune + haiku_beta6 + c64_geos +
       video_toaster + mercury_flight + macintosh + atari_st
   end
 
@@ -81,6 +82,7 @@ RSpec.describe "Built recipe package" do
       archive = Gem::Package.build(specification, false, false, File.join(directory, "theme.gem"))
       package = Gem::Package.new(archive)
       recipes = "v3|texas_bluebonnet|workbench_13|workbench_2|workbench_3|mui|amigaos_4|aros_zune|haiku_beta6|" \
+                "c64_geos|" \
                 "video_toaster_4000|mercury_flight|macintosh_mono|macintosh_color|atari_st"
       concern_files = package.contents.grep(%r{\Alib/active_admin/themes/recipes/(?:#{recipes})/.*\.css\z})
       expect(concern_files).to match_array(packaged_concerns)
