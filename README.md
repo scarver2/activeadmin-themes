@@ -10,8 +10,6 @@ Install the [Atari ST GEM study](docs/atari-st.md) with the `atari_st` recipe ke
 
 ## Status
 
-Install the [Commodore 64 GEOS study](docs/c64-geos.md) with the `c64_geos` recipe key.
-
 Requiring `activeadmin-themes` does **not** restyle a Rails application. Hosts explicitly install a recipe, own the resulting CSS file, and add its import to their existing Tailwind entrypoint.
 
 The source currently identifies as `0.2.0`. No gem release has been published.
@@ -46,6 +44,8 @@ The catalog also includes `:texas_bluebonnet`, the first full theme built on the
 `:video_toaster_4000` translates the dense broadcast-workstation character of the 1993 Video Toaster 4000 and period LightWave into an original dark control-field composition. It uses labeled bays, recessed data wells, and restrained channel/status colors without copying NewTek or LightWave source, artwork, marks, screenshots, icons, fonts, or behavior.
 
 `:mercury_flight` translates Sheriff's preserved Mercury Flight campaign-operations theme into an original oxblood, paper, charcoal, and signal-coral composition. It preserves compact navigation, dense campaign data, contextual tools, and direct actions without redistributing the reference corpus's images, fonts, icon font, source, markup, names, data, or behavior.
+
+[`:c64_geos`](docs/c64-geos.md) frames a folded directory with a cyan command strip and a right-hand device column.
 
 ```bash
 bundle exec rake 'activeadmin_themes:install[texas_bluebonnet,app/assets/stylesheets/active_admin.css]'
