@@ -23,7 +23,7 @@ GEM
       erubi (~> 1.11)
       rails-dom-testing (~> 2.2)
       rails-html-sanitizer (~> 1.6, >= 1.7.2)
-    activeadmin (4.0.0.beta22)
+    activeadmin (4.0.0.beta24)
       arbre (~> 2.0)
       csv
       formtastic (>= 6.0)
@@ -332,6 +332,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  activeadmin (= 4.0.0.beta24)
   activeadmin-themes!
   bundler-audit (~> 0.9)
   capybara (~> 3.40)
@@ -356,7 +357,7 @@ DEPENDENCIES
 CHECKSUMS
   actionpack (8.1.4.1) sha256=8c6f2e7cbd2653ef0539bde1ff20eb3e2e264e366affe56f0ba7f06d3670cb4b
   actionview (8.1.4.1) sha256=d25b4d9cf8d0c0195ffcfe8b2cf3fcbe6fea54fd7c17f1a9cb8182881463f12b
-  activeadmin (4.0.0.beta22) sha256=0f890af53164254f51426a8675999b6aeaae859c10642dae84c5655286d941eb
+  activeadmin (4.0.0.beta24) sha256=06645b19bd7e938bf60c804ea911db4b4b28459617b57c0a6d1a0b0ebb708160
   activeadmin-themes (0.2.0)
   activemodel (8.1.4.1) sha256=063caf105372fbc98b2d789e4be23de63ac5c043f7d9330f04e2caddb7012805
   activerecord (8.1.4.1) sha256=bd65599ca0b5d210937f835d42c7aff69d271741c75aab022730be6cbce67e87
