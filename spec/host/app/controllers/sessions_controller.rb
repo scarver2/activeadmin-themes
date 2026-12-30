@@ -22,7 +22,6 @@ class SessionsController < ApplicationController
   end
 
   def public_page
-    render html: "<!doctype html><html><head><title>Public Page | Themes Lab</title></head>" \
-                 "<body><h1>Public Page</h1><a href='/admin'>Open Themes Lab</a></body></html>".html_safe
+    render :public_page, layout: false
   end
 end

@@ -2,6 +2,7 @@
 # frozen_string_literal: true
 
 class ApplicationController < ActionController::Base
+  protect_from_forgery with: :exception
   helper_method :current_demo_user
 
   def authenticate_demo!

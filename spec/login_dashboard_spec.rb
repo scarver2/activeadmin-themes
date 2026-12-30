@@ -4,6 +4,12 @@
 require "rails_helper"
 
 RSpec.describe "V3 opt-in login and dashboard", type: :feature do
+  it "rejects a login without a CSRF token and hides exception details" do
+    page.driver.browser.post("/login", { password: "demo" })
+    expect(page.status_code).to eq(422)
+    expect(page.body).not_to include("InvalidAuthenticityToken")
+  end
+
   it "keeps the opt-in login outside index table hooks" do
     visit "/login"
     expect(page).not_to have_css(".data-table, .paginated-collection")

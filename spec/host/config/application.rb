@@ -18,7 +18,7 @@ module ThemeHost
     # Public fixture-only secret; never deploy this host configuration.
     config.secret_key_base = "local-synthetic-theme-host-" * 8
     config.hosts = ["127.0.0.1", "localhost", "www.example.com"]
-    config.consider_all_requests_local = true
+    config.consider_all_requests_local = false
     config.action_controller.allow_forgery_protection = true
     config.logger = Logger.new($stderr)
     config.log_level = :warn

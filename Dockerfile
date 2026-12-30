@@ -3,7 +3,7 @@
 FROM ghcr.io/jdx/mise:2026.8.2@sha256:010e6829a39dafea7a660d15d72b730023fb36ab27c65ed0d65c325d6c979a61
 
 WORKDIR /theme
-ENV MISE_TRUSTED_CONFIG_PATHS=/theme MISE_YES=1 BUNDLE_FROZEN=true
+ENV MISE_DATA_DIR=/opt/mise-data MISE_TRUSTED_CONFIG_PATHS=/theme MISE_YES=1 BUNDLE_FROZEN=true
 COPY . .
 # Mise bootstraps the pinned tools and existing build scripts only.
 RUN mise use --global ruby@4.1.0 node@24 \
@@ -18,5 +18,7 @@ RUN mise use --global ruby@4.1.0 node@24 \
 
 # Runtime dispatch is direct; no mise exec or shims are needed.
 ENV PATH="/opt/verification-ruby/bin:/opt/verification-node/bin:${PATH}"
+ENV HOME=/tmp
+USER 10001:10001
 ENTRYPOINT []
 CMD ["bundle", "exec", "ruby", "scripts/verify_host_assets.rb"]
