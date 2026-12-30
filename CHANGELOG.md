@@ -6,6 +6,8 @@ This project has not published its first release.
 
 ## 0.2.0
 
+- Add independent Macintosh Mono and Macintosh Color Heritage recipes.
+
 - Add explicit reusable `Skin`, `Composition`, and deterministic `StylesheetManifest` contracts.
 - Register Texas Bluebonnet as the first full theme derived from the approved Showcase composition.
 - Register Workbench 1.3 as a historically grounded fixed-presentation heritage theme.

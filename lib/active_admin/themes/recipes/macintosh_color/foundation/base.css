@@ -1,0 +1,16 @@
+/* lib/active_admin/themes/recipes/macintosh_color/foundation/base.css */
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-workspace {
+  background: var(--macintosh-color-desk);
+  border: 1px solid var(--macintosh-color-ink);
+  color: var(--macintosh-color-ink);
+  color-scheme: light;
+  font: 0.9375rem/1.35 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+  & a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+  & :is(a, button, input, select, summary, [tabindex]):focus-visible {
+    outline: 3px solid var(--macintosh-color-ink);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--macintosh-color-paper);
+  }
+  & ::selection { color: var(--macintosh-color-highlight); background: var(--macintosh-color-selected); }
+}

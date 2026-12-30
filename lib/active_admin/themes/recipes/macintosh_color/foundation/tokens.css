@@ -1,0 +1,10 @@
+/* lib/active_admin/themes/recipes/macintosh_color/foundation/tokens.css */
+body[data-activeadmin-theme="macintosh_color"] {
+  --macintosh-color-desk: #578382;
+  --macintosh-color-paper: #fff;
+  --macintosh-color-ink: #10121a;
+  --macintosh-color-selected: #223d87;
+  --macintosh-color-highlight: #fff;
+  --macintosh-color-edge: #565869;
+  --macintosh-color-face: #dedee5;
+}

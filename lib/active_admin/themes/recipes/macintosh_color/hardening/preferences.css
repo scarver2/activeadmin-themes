@@ -1,0 +1,10 @@
+/* lib/active_admin/themes/recipes/macintosh_color/hardening/preferences.css */
+@media (prefers-reduced-motion: reduce) {
+  body[data-activeadmin-theme="macintosh_color"] .macintosh-color-workspace * { transition: none; animation: none; scroll-behavior: auto; }
+}
+@media (forced-colors: active) {
+  body[data-activeadmin-theme="macintosh_color"] .macintosh-color-workspace { background: Canvas; color: CanvasText; }
+  body[data-activeadmin-theme="macintosh_color"] .macintosh-color-workspace :focus-visible { outline: 3px solid Highlight; }
+  body[data-activeadmin-theme="macintosh_color"] .macintosh-color-data-table tbody tr:focus-within { outline: 2px solid Highlight; }
+  body[data-activeadmin-theme="macintosh_color"] .macintosh-color-actions .macintosh-color-primary-action { border: 3px double ButtonText; }
+}

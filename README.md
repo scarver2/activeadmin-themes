@@ -2,6 +2,8 @@
 
 # ActiveAdmin Themes
 
+The [Classic Macintosh studies](docs/classic-macintosh.md) add two separately installable recipes, `macintosh_mono` and `macintosh_color`.
+
 Explicit, inspectable visual theme recipes for ActiveAdmin 4.
 
 ## Status

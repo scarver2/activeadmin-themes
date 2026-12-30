@@ -1,0 +1,9 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/surfaces/workspace.css */
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 29%);
+  align-items: start;
+  gap: 1.25rem;
+  padding: 0 1.25rem 1.25rem;
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-footer { border-block: 1px solid var(--macintosh-mono-ink) 0; }

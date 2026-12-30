@@ -1,0 +1,9 @@
+/* lib/active_admin/themes/recipes/macintosh_color/surfaces/workspace.css */
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(15rem, 29%);
+  align-items: start;
+  gap: 1.25rem;
+  padding: 0 1.25rem 1.25rem;
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-footer { border-block: 1px solid var(--macintosh-color-ink) 0; }
