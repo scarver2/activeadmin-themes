@@ -1,0 +1,2192 @@
+{
+  "schema_version": 1,
+  "source_sha": "76608ee6d522f31ce4bf262dcbcf48d6da61555d",
+  "browser": "Chrome 159.0.8154.113",
+  "operating_system": "macOS 27.3.1",
+  "captured_at": "2026-12-30T16:54:47.239Z",
+  "build_command": "bin/host-assets && bin/ci, then PORT=4319 bin/host",
+  "cases": [
+    {
+      "id": "390-light-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "390-light-matrix-dashboard.png",
+        "sha256": "36232de19b05cf1260969e274987792b41ce04aa7d2c0b2a1d077b71614c2466"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "390-light-matrix-show.png",
+        "sha256": "4f3571c690cd19a7c0d948fc6e9ba68b3e659c0156e0d6acebb086c15e405fba"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "390-light-matrix-edit.png",
+        "sha256": "5a75aea60a2c6e05a75185e239ade81ee2cc4f1188cf974e00bae0c12c639c86"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "390-light-matrix-index.png",
+        "sha256": "e532207f4ed4fefd7f64a2e01a2febb52f94b30365d0e730f6e73a035fa747ea"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "390-light-matrix-empty.png",
+        "sha256": "d38f8f1ea175ce3e3d9a74e4dfef3859a12a63930d8b37b090d5e9d286ef4910"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "390-light-matrix-long.png",
+        "sha256": "af700297e0440ef914ee1493a6bba06b31c4dbdb769a5f9f962adc97ee1b298d"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "390-light-matrix-new.png",
+        "sha256": "6d93e6eb123496a799f924cf762b139c6c271376d43a0fa1903325d0d2208894"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "390-light-matrix-validation.png",
+        "sha256": "d9ae543302185cb27201fea2c275e74d1bd703cf7b0ec947c1a8a1a03d899ee4"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "390-light-matrix-login.png",
+        "sha256": "2a78b0b0930a3626316c93ac0448d86018b82d9b4051342edb48950f5c9c936f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "390-light-extra-rejected.png",
+        "sha256": "48212330612cc29c19b507268ab2b5a106b9408e9911ca68b0b0984d430846a0"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-interaction-navigation",
+      "kind": "interaction",
+      "surface": "navigation",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Drawer or account menu opens over dashboard content.",
+      "screenshot": {
+        "path": "390-light-interaction-navigation.png",
+        "sha256": "e1abeb5c500ebcd7019b389abedbd22852db8f77e7a2142903ba1c6dd75f6c4b"
+      },
+      "interaction": "navigation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-interaction-index",
+      "kind": "interaction",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?order=quantity_desc",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Rows remain inside the collection scroller. Sorted by quantity and checked rows. Ready scope page two showed 16\u201323 of 23.",
+      "screenshot": {
+        "path": "390-light-interaction-index.png",
+        "sha256": "c6b57d29e5c57c8585cee3a38a336201712245896d96396be35eff99c84f9e4f"
+      },
+      "interaction": "index",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-interaction-filters",
+      "kind": "interaction",
+      "surface": "filters",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?utf8=%E2%9C%93&order=id_desc&q%5Bname_eq%5D=Synthetic+Product+01&commit=Filter",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Name equality shows one matching product.",
+      "screenshot": {
+        "path": "390-light-interaction-filters.png",
+        "sha256": "573c37a394b3a9ac0c9fa66a8f0410b259811d7d4b3c82338bb939c1498cde8a"
+      },
+      "interaction": "filters",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-interaction-forms",
+      "kind": "interaction",
+      "surface": "forms",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Added nested fields remain in the edit form. Remove and save completed.",
+      "screenshot": {
+        "path": "390-light-interaction-forms.png",
+        "sha256": "4e67982b06d1e8663fa19000968fa4ce0311843e4d66891aed41f3f648184321"
+      },
+      "interaction": "forms",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "768-light-matrix-dashboard.png",
+        "sha256": "3fdc6c4c4132192b728a0c87e75c1809503fbdade2922f98df1b8f157d5ae892"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "768-light-matrix-show.png",
+        "sha256": "2e5085a7c25afa69eb78679cbad4233ab3eca8143932d4de95b616c682212328"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "768-light-matrix-edit.png",
+        "sha256": "abb9ef92a8559e4521d48f13d46c48166f2a2d21cb99a2b87cb82ea86c7e92fb"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Table scroll width 742px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "768-light-matrix-index.png",
+        "sha256": "ab4f237eddf6a4f5d84ae1eb8d00eb6dd3cb48d21f1cb26a272b601f998cd055"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "768-light-matrix-empty.png",
+        "sha256": "0ae780130171ad4f05355a37d1f897f47adb18cd493453bc0f87e77edd98b6e5"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "768-light-matrix-long.png",
+        "sha256": "425848571c795e660c42e37c78f155ebe51b1708c02e50951e5333536014c038"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "768-light-matrix-new.png",
+        "sha256": "250f5609f51f8988f28c5b6203e0e820561b652acfbc48fabcdb643eb2014c6f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "768-light-matrix-validation.png",
+        "sha256": "d5b1b1c261b2bf41dee608e918b3ffa3742c7f78e43dcd8de90cc699d31bf263"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "768-light-matrix-login.png",
+        "sha256": "e5d7e71dd25a805b53dfddf44697dfa11a608bd836f955d7fbe95ce38406d97e"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-light-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "light",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "768-light-extra-rejected.png",
+        "sha256": "5d2409f4dcbd698228f56a070d2a937720b761542388c9b96d99e76ca2c0172e"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "1024-light-matrix-dashboard.png",
+        "sha256": "1fbef9d2d93af5b4d39953f10ec0dcc1abda3fc8ea8f892c62b0527c84579bb3"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "1024-light-matrix-show.png",
+        "sha256": "c9a6b6b42f6c804ec0b5ae3de8d0257020c89c0f9e6028134dc57c8571236972"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "1024-light-matrix-edit.png",
+        "sha256": "64a68a0c70702c22c30ecc607ed394ad1ede7c2286daade4c72fe488cf5a110c"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Table scroll width 688px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "1024-light-matrix-index.png",
+        "sha256": "aa441620597c572ec42da76656383d440077b1ba3d73141b69376a1b14b30c5f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "1024-light-matrix-empty.png",
+        "sha256": "552112518f48846e1a33b4cf2c06cde32abed885c1ce197f7cba6f647c6b8ec3"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "1024-light-matrix-long.png",
+        "sha256": "cc2b47de3fe1bbdb03d51003614b960be2549e41f443adefe541fe5fd8c5820f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "1024-light-matrix-new.png",
+        "sha256": "9ea9af6fa5e821a047f5d741611855f449d4ee15bb9565a05e8d713b495c5ba0"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "1024-light-matrix-validation.png",
+        "sha256": "1ee9c8d9ca68381e20b47e7d7d6dfeee398018885c0738bd4962054edbade73c"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "1024-light-matrix-login.png",
+        "sha256": "636c77b5ec5aa09ed998fbdcd4a2938d606866d62e9d93eaf20b2074a30189d7"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-light-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "light",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "1024-light-extra-rejected.png",
+        "sha256": "657ae92d4f75fbdceece8505d81d7bfea235688c5b07f9e1af23208cb35b5874"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "1440-light-matrix-dashboard.png",
+        "sha256": "ace9a3a2bab169068b3a4832a356f36aee18bf35b682f5ebb0a024dc5639ff8c"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "1440-light-matrix-show.png",
+        "sha256": "86e9bb75b436651c549179e111daa947b2f318028aa3d0d495989d59a7f3064a"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "1440-light-matrix-edit.png",
+        "sha256": "8f554c2955b52ba4eb55190dfbb402625f5c1639bca1545eefdf6d7e5326bf30"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "1440-light-matrix-index.png",
+        "sha256": "d92fb4899e9106f31be7a0b2aa10dd83637faddd2bfb436bc91fbc96b036aaca"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "1440-light-matrix-empty.png",
+        "sha256": "851ab46ce3539be829710f1137bf3c63f6321780c3106b11b7aa6b2533e633b5"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "1440-light-matrix-long.png",
+        "sha256": "8bbc9ba0b519602010eb0e0efb2adc76f9c22ee9df9a81f133fa19be9a0db06d"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "1440-light-matrix-new.png",
+        "sha256": "7c77423afea8d67ce54fecf3a5fe139fff9e34ec98122565eaa57852fbf02682"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "1440-light-matrix-validation.png",
+        "sha256": "a1329ab6bc0a34dfb1c3eff8e4a89cf5a2ce71437fb001effb9c9b0da97c3406"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "1440-light-matrix-login.png",
+        "sha256": "d64713595f6011a33ce5189a7140547f0c4a39f4c132326694dfbb1340559e49"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "1440-light-extra-rejected.png",
+        "sha256": "19da6218d3528b5dabb91ec417df748327f6d332c3a16288162ee113c741967f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-interaction-navigation",
+      "kind": "interaction",
+      "surface": "navigation",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Drawer or account menu opens over dashboard content.",
+      "screenshot": {
+        "path": "1440-light-interaction-navigation.png",
+        "sha256": "cb7b2c9a450e7057d0f06b518c6123c5942236cafe4f937f087a5b9a90587382"
+      },
+      "interaction": "navigation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-interaction-index",
+      "kind": "interaction",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?order=quantity_desc",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Rows remain inside the collection scroller. Sorted by quantity and checked rows. Ready scope page two showed 16\u201323 of 23.",
+      "screenshot": {
+        "path": "1440-light-interaction-index.png",
+        "sha256": "a368d125d7d659827e2037961f21bf361ac8af20b2619d881d5d903d0dd10f4f"
+      },
+      "interaction": "index",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-interaction-filters",
+      "kind": "interaction",
+      "surface": "filters",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?utf8=%E2%9C%93&order=id_desc&q%5Bname_eq%5D=Synthetic+Product+01&commit=Filter",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Name equality shows one matching product.",
+      "screenshot": {
+        "path": "1440-light-interaction-filters.png",
+        "sha256": "44b3f659cf9870690dd656d9b259af43113493ce6c090eac671466f189f553c2"
+      },
+      "interaction": "filters",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-interaction-forms",
+      "kind": "interaction",
+      "surface": "forms",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Added nested fields remain in the edit form. Remove and save completed.",
+      "screenshot": {
+        "path": "1440-light-interaction-forms.png",
+        "sha256": "820de09e18916da08554af9518d4fc465f2699eddb4beb62d1db7ea52fda524f"
+      },
+      "interaction": "forms",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-preference-reduced-motion",
+      "kind": "preference",
+      "surface": "reduced-motion",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Browser media query matched and the table stayed inside the page.",
+      "screenshot": {
+        "path": "1440-light-preference-reduced-motion.png",
+        "sha256": "695830ea9b7f882831136c8166b383f18b48ab37348184606cf8b0412782b4b9"
+      },
+      "preference": "reduced-motion",
+      "preference_active": true,
+      "preference_source": "browser-emulation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-light-preference-forced-colors",
+      "kind": "preference",
+      "surface": "forced-colors",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Browser media query matched and the table stayed inside the page.",
+      "screenshot": {
+        "path": "1440-light-preference-forced-colors.png",
+        "sha256": "5ba9ff9a0eeb4504ff7a435b1c7db5ee2da7016e8263dd1c2c6c0f91e2974d16"
+      },
+      "preference": "forced-colors",
+      "preference_active": true,
+      "preference_source": "browser-emulation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-light-preference-coarse-pointer",
+      "kind": "preference",
+      "surface": "coarse-pointer",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Browser media query matched and the table stayed inside the page.",
+      "screenshot": {
+        "path": "390-light-preference-coarse-pointer.png",
+        "sha256": "edf0267f47e95cfd62a0db0f86c4c6a6124e43f8e67c4fd5e3e231eb54ae16df"
+      },
+      "preference": "coarse-pointer",
+      "preference_active": true,
+      "preference_source": "browser-emulation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "390-dark-matrix-dashboard.png",
+        "sha256": "10ed5f758a3422cb664de8d4233f0c9ac00756490a939feb2222c4eb6c6aeb9f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "390-dark-matrix-show.png",
+        "sha256": "94b21178bd139d57eb9c629119b879569c95a0a3de4f832ffad5174dc89b66aa"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "390-dark-matrix-edit.png",
+        "sha256": "468936f9182b8482a509dec14e89fa7880aa4518299d9f064ff6a4d31aa85cf7"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "390-dark-matrix-index.png",
+        "sha256": "8429f3fe0a94ed67d43de5cb90761c6e849a2b3d3244ef08802dadb151aeeb34"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "390-dark-matrix-empty.png",
+        "sha256": "9845a0486756187fa2924cdf08165b33b244bff8f2259616411baf6e28205119"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "390-dark-matrix-long.png",
+        "sha256": "099c83119db2ad665b3dcc25b0c46fc0213024c4a2c1e59502eb9920017ba812"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "390-dark-matrix-new.png",
+        "sha256": "9b440f8c71f6c8b836eb7e8311cb6134352c9fa83368ef9e760677c3852026dc"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "390-dark-matrix-validation.png",
+        "sha256": "018400269231370e3af9d70608d7500a5858738e81e060984d3a9bee3e4cb49e"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "390-dark-matrix-login.png",
+        "sha256": "3ad6522f196596db7c8ba28f045799fd91021a0cf07c8f5c05d2fc2fffca4a65"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "390-dark-extra-rejected.png",
+        "sha256": "f0dcda03ab3e2bf3f020e4b1dc0a05631ab5e4a28f46b80bb14515d3583db8c7"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-interaction-navigation",
+      "kind": "interaction",
+      "surface": "navigation",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Drawer or account menu opens over dashboard content.",
+      "screenshot": {
+        "path": "390-dark-interaction-navigation.png",
+        "sha256": "3ed694fbbc1e9f2f2850b045243ef39af82f7f16156637aad7ccfc6f2101ab96"
+      },
+      "interaction": "navigation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-interaction-index",
+      "kind": "interaction",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?order=quantity_desc",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Rows remain inside the collection scroller. Sorted by quantity and checked rows. Ready scope page two showed 16\u201323 of 23.",
+      "screenshot": {
+        "path": "390-dark-interaction-index.png",
+        "sha256": "2ba5e23f4cf22a3d21e502b1c2fbe0bd576d8b0b2b31164b8474b866c41ac500"
+      },
+      "interaction": "index",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-interaction-filters",
+      "kind": "interaction",
+      "surface": "filters",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?utf8=%E2%9C%93&order=id_desc&q%5Bname_eq%5D=Synthetic+Product+01&commit=Filter",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Name equality shows one matching product.",
+      "screenshot": {
+        "path": "390-dark-interaction-filters.png",
+        "sha256": "ea4a7a2281f9e06c115922b0e65309f975dbc73c854d1f650d20c927fc38167f"
+      },
+      "interaction": "filters",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-interaction-forms",
+      "kind": "interaction",
+      "surface": "forms",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Added nested fields remain in the edit form. Remove and save completed.",
+      "screenshot": {
+        "path": "390-dark-interaction-forms.png",
+        "sha256": "3460910290a9adf6c04af1b4e2177105754abadf361c7b403a4627e605ac71a6"
+      },
+      "interaction": "forms",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "768-dark-matrix-dashboard.png",
+        "sha256": "e830f35542c3aaec3c2ccddf9c38b97e5a35b3513f4352078cd956bae367f140"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "768-dark-matrix-show.png",
+        "sha256": "75f39780dd1f7e2f1511647784b11867b7f8924f13c093178af3b7b3f73b2355"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "768-dark-matrix-edit.png",
+        "sha256": "0bec578ec5602eb3a4fd3f5bfde8a3e52e8d1a14f589f9596df5e305250a87fb"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Table scroll width 742px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "768-dark-matrix-index.png",
+        "sha256": "eaaf71a9e754a60586a1750fb29e138230acea1fe10e821a646db1c85741473b"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "768-dark-matrix-empty.png",
+        "sha256": "2e602de1e1d274149355e6003f409ec1b120c48c37431328acb04728d232b7de"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "768-dark-matrix-long.png",
+        "sha256": "059146111121d4250eb0d2b3571068ebd7f03a98fd64f494f2c4376e53e174d3"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "768-dark-matrix-new.png",
+        "sha256": "42370e5de3f0c3c509fcf185d8262a4e8b01ce108c9aa981f30072ec6997e4f0"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "768-dark-matrix-validation.png",
+        "sha256": "730be6aea533c277c318692c72ed0eedd360b3703aaa21e230bd06b15f726608"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "768-dark-matrix-login.png",
+        "sha256": "23e35d83736c14a7db22b32667625c36114503bde11de342fff4ab4e792a1fe8"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "768-dark-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "dark",
+      "viewport": {
+        "width": 768,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 768px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "768-dark-extra-rejected.png",
+        "sha256": "215d3fdc5ef7f63ed82f8fbd11f13567811285d307df39c915dbb31dc0c9dde3"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "1024-dark-matrix-dashboard.png",
+        "sha256": "433ce8195effe194a6a509528614952736c55ef18d7de88724763cbda1a56011"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "1024-dark-matrix-show.png",
+        "sha256": "bc1ebb541d95f1f69b1253f4f129e372801e06e50a3a12bc67837bfc11cdff9f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "1024-dark-matrix-edit.png",
+        "sha256": "e739446bfc83cf613be3ea499b0b751add8d3949fc8632205b6c670893444496"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Table scroll width 688px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "1024-dark-matrix-index.png",
+        "sha256": "2ab52e6f3e3712cb608cba4c289de78325b4e85e55eeab9521779637781bc34f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "1024-dark-matrix-empty.png",
+        "sha256": "e3b3f158cec5630d7caa5cf63bbaf126b6bc4d7e7017d5006307f243475b6a00"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "1024-dark-matrix-long.png",
+        "sha256": "28dcfc183f47c822839e642968194ed562729ae429b2dde3cfe339311a311ff5"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "1024-dark-matrix-new.png",
+        "sha256": "4aefb1fad621fab67c022ca5744afaa0dd89936e6f995233f593e64901f1e37c"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "1024-dark-matrix-validation.png",
+        "sha256": "8a5181cdbc6d69d473419dea766d429179971514c269384ab3a4685e61f19484"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "1024-dark-matrix-login.png",
+        "sha256": "ac3e5187967386fa813ccc228a74f92a181a8e1b044dc97295200bb49382df08"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1024-dark-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "dark",
+      "viewport": {
+        "width": 1024,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1024px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "1024-dark-extra-rejected.png",
+        "sha256": "0d2fde37ba8187992a2fa370357356c39f18873bee94ef8fcc45eeb0bd1693a6"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "1440-dark-matrix-dashboard.png",
+        "sha256": "c2072945d8af735c36f2a8d705592f937b06161f102299830c3dccb8bf5105bf"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Wrapped description stays within the attribute table.",
+      "screenshot": {
+        "path": "1440-dark-matrix-show.png",
+        "sha256": "429822a74e2c49df62ed475fbcc6a3ee9d6e4f076db6404b32b11324083b4b10"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Existing values and note action are visible.",
+      "screenshot": {
+        "path": "1440-dark-matrix-edit.png",
+        "sha256": "b98709e4b52b1d9084d607f17f74f9a4bbcf2da0baa67e8ab1a59365234b948f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "1440-dark-matrix-index.png",
+        "sha256": "3e14a2afb488725403500e317a3292355f24f9d8020fcdbc4af867aaef77f1b6"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Empty state and search controls remain available.",
+      "screenshot": {
+        "path": "1440-dark-matrix-empty.png",
+        "sha256": "4984cc78acafdb1e6b741ef1293032c0bc34bc1682133d1e93d3ece5771fe53d"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Unbroken search text wraps inside the applied-filter list.",
+      "screenshot": {
+        "path": "1440-dark-matrix-long.png",
+        "sha256": "f580d643d9241ff825a7cb04728a35919f6ea922a1df9ca77971454464b94b95"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "1440-dark-matrix-new.png",
+        "sha256": "fd6aa319236df7f7250aca4d80aeeb2b39fa7bca08f56c7862bfbfcb32d5cb9f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Name and quantity errors appear beside their controls.",
+      "screenshot": {
+        "path": "1440-dark-matrix-validation.png",
+        "sha256": "3c55d27bdbb6fca502ce2b53c39bfdafb913c1ae894e56373da9a1444d42d67f"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Login fields and submit control fit the viewport.",
+      "screenshot": {
+        "path": "1440-dark-matrix-login.png",
+        "sha256": "e3cdb2d05eb060d52fdb95d4a031531b8628d11fd533741e3dcf8b90131aa321"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. The rejected password leaves the login form available.",
+      "screenshot": {
+        "path": "1440-dark-extra-rejected.png",
+        "sha256": "fbd48b96dbb127751492e3971c30123d861e2fe85ee741747fd86c68ce59043b"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-interaction-navigation",
+      "kind": "interaction",
+      "surface": "navigation",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Drawer or account menu opens over dashboard content.",
+      "screenshot": {
+        "path": "1440-dark-interaction-navigation.png",
+        "sha256": "9d81953a502f00c31cae0a58afb88a5f0c211d01580a1456f63ea23859b7de87"
+      },
+      "interaction": "navigation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-interaction-index",
+      "kind": "interaction",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?order=quantity_desc",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Rows remain inside the collection scroller. Sorted by quantity and checked rows. Ready scope page two showed 16\u201323 of 23.",
+      "screenshot": {
+        "path": "1440-dark-interaction-index.png",
+        "sha256": "b710382e69f98b7ad15c768a7f017a2f450b5347c4c632324eb1690e6924b9ab"
+      },
+      "interaction": "index",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-interaction-filters",
+      "kind": "interaction",
+      "surface": "filters",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?utf8=%E2%9C%93&order=id_desc&q%5Bname_eq%5D=Synthetic+Product+01&commit=Filter",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Name equality shows one matching product.",
+      "screenshot": {
+        "path": "1440-dark-interaction-filters.png",
+        "sha256": "23f48127bde076574e5943f2d708e9806e745854ace7d8224288c9949da57b3a"
+      },
+      "interaction": "filters",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-interaction-forms",
+      "kind": "interaction",
+      "surface": "forms",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Added nested fields remain in the edit form. Remove and save completed.",
+      "screenshot": {
+        "path": "1440-dark-interaction-forms.png",
+        "sha256": "48f2f41225e261b1c4adf1530385b926c50283c7bff00e61251a00f97c44d4f1"
+      },
+      "interaction": "forms",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-preference-reduced-motion",
+      "kind": "preference",
+      "surface": "reduced-motion",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Browser media query matched and the table stayed inside the page.",
+      "screenshot": {
+        "path": "1440-dark-preference-reduced-motion.png",
+        "sha256": "e82a64e0a8f65028e0b7ec63abd106aea7b804ea3f19c9a48a1b4056d1a7b4d4"
+      },
+      "preference": "reduced-motion",
+      "preference_active": true,
+      "preference_source": "browser-emulation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "1440-dark-preference-forced-colors",
+      "kind": "preference",
+      "surface": "forced-colors",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. Browser media query matched and the table stayed inside the page.",
+      "screenshot": {
+        "path": "1440-dark-preference-forced-colors.png",
+        "sha256": "5613dc20ee6820258a7efca79f057283928bf99d8efebc169762925fabbd9649"
+      },
+      "preference": "forced-colors",
+      "preference_active": true,
+      "preference_source": "browser-emulation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "390-dark-preference-coarse-pointer",
+      "kind": "preference",
+      "surface": "coarse-pointer",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. Browser media query matched and the table stayed inside the page.",
+      "screenshot": {
+        "path": "390-dark-preference-coarse-pointer.png",
+        "sha256": "2b84588daa6a571ed5c6af29ccd6703d8ab0fb7e3e465b4721855b6bab716d1a"
+      },
+      "preference": "coarse-pointer",
+      "preference_active": true,
+      "preference_source": "browser-emulation",
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "zoom-light-dashboard",
+      "kind": "zoom",
+      "palette": "light",
+      "surface": "dashboard",
+      "route": "/admin",
+      "viewport": {
+        "width": 720,
+        "height": 450
+      },
+      "zoom_percent": 200,
+      "zoom": {
+        "method": "browser-native",
+        "reported_factor": 2,
+        "baseline_css_width": 1440
+      },
+      "status": "pass",
+      "observation": "Document width 720px at 200% Chrome default zoom. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "zoom-light-dashboard.png",
+        "sha256": "5f75978c5bfaf9f91cdeed3dcb88ca67f16e9330f3a42716f8c9c7ec7b95fdd9"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "zoom-light-index",
+      "kind": "zoom",
+      "palette": "light",
+      "surface": "index",
+      "route": "/admin/products",
+      "viewport": {
+        "width": 720,
+        "height": 450
+      },
+      "zoom_percent": 200,
+      "zoom": {
+        "method": "browser-native",
+        "reported_factor": 2,
+        "baseline_css_width": 1440
+      },
+      "status": "pass",
+      "observation": "Document width 720px at 200% Chrome default zoom. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "zoom-light-index.png",
+        "sha256": "7af6ccc48b10d468740d8960fdca56f010c787b117afa571c45e0bb58f7add40"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "zoom-light-new",
+      "kind": "zoom",
+      "palette": "light",
+      "surface": "new",
+      "route": "/admin/products/new",
+      "viewport": {
+        "width": 720,
+        "height": 450
+      },
+      "zoom_percent": 200,
+      "zoom": {
+        "method": "browser-native",
+        "reported_factor": 2,
+        "baseline_css_width": 1440
+      },
+      "status": "pass",
+      "observation": "Document width 720px at 200% Chrome default zoom. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "zoom-light-new.png",
+        "sha256": "9857f08995febbef64a3580ba130144d8e9b24c03977425cbfe58181a3d2df93"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "zoom-dark-dashboard",
+      "kind": "zoom",
+      "palette": "dark",
+      "surface": "dashboard",
+      "route": "/admin",
+      "viewport": {
+        "width": 720,
+        "height": 450
+      },
+      "zoom_percent": 200,
+      "zoom": {
+        "method": "browser-native",
+        "reported_factor": 2,
+        "baseline_css_width": 1440
+      },
+      "status": "pass",
+      "observation": "Document width 720px at 200% Chrome default zoom. The identifier wraps inside the panel.",
+      "screenshot": {
+        "path": "zoom-dark-dashboard.png",
+        "sha256": "df87fbb38b5b0f681a06a6a9636f0832c6a03221f4bd07a82f508032ef43c9cc"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "zoom-dark-index",
+      "kind": "zoom",
+      "palette": "dark",
+      "surface": "index",
+      "route": "/admin/products",
+      "viewport": {
+        "width": 720,
+        "height": 450
+      },
+      "zoom_percent": 200,
+      "zoom": {
+        "method": "browser-native",
+        "reported_factor": 2,
+        "baseline_css_width": 1440
+      },
+      "status": "pass",
+      "observation": "Document width 720px at 200% Chrome default zoom. Rows remain inside the collection scroller.",
+      "screenshot": {
+        "path": "zoom-dark-index.png",
+        "sha256": "c11315913a020b17fecad99192a2329d021829c6fb9ecb26d17dce2feba463e5"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    },
+    {
+      "id": "zoom-dark-new",
+      "kind": "zoom",
+      "palette": "dark",
+      "surface": "new",
+      "route": "/admin/products/new",
+      "viewport": {
+        "width": 720,
+        "height": 450
+      },
+      "zoom_percent": 200,
+      "zoom": {
+        "method": "browser-native",
+        "reported_factor": 2,
+        "baseline_css_width": 1440
+      },
+      "status": "pass",
+      "observation": "Document width 720px at 200% Chrome default zoom. The form stacks fields and retains its action row.",
+      "screenshot": {
+        "path": "zoom-dark-new.png",
+        "sha256": "36cb47eb5be56f6504878cc9a566de5e2d2bf0e68b307ec708bab5b7b3fb73bc"
+      },
+      "reviewed_by": "Codex (layout and browser measurements)"
+    }
+  ],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)",
+    "Failed to load resource: the server responded with a status of 422 (Unprocessable Content)"
+  ],
+  "assets": {
+    "/assets/active_admin-6547cd96.css": [
+      200,
+      "text/css"
+    ],
+    "/assets/active_admin-14c89a47.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/rails_ujs_esm-5185c64b.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/dark_mode_toggle-b8626080.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/batch_actions-7a1242fe.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/filters-08423b25.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/flowbite-5f2dd996.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/utils/dom-720c5461.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/has_many-7c74ccf7.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/main_menu-5c23ecf4.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/per_page-77525d22.js": [
+      200,
+      "text/javascript"
+    ]
+  },
+  "fixture": "45 seeded products. Browser clock fixed at 2026-12-30T12:00:00Z. Synthetic edit retains product 45 values."
+}
