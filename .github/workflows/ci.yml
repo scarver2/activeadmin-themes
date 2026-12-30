@@ -10,17 +10,46 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ruby: ["4.0", "4.1.0"]
+    env:
+      MISE_RUBY_VERSION: ${{ matrix.ruby }}
+      BUNDLE_FROZEN: "true"
     steps:
       - uses: actions/checkout@v5
-      - uses: jdx/mise-action@v3
+      - uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
           cache: npm
-      - uses: ruby/setup-ruby@v1
-        with:
-          bundler-cache: true
-          ruby-version: "4.0"
+      - name: Verify the test runtime selected by mise
+        run: |
+          mise exec -- ruby -e '
+            expected = ENV.fetch("MISE_RUBY_VERSION")
+            actual = RUBY_VERSION
+            abort "Expected Ruby #{expected}, found #{actual}" unless
+              actual == expected || (expected == "4.0" && actual.start_with?("4.0."))
+            puts actual
+          '
+      - name: Install the frozen bundle with the test interpreter
+        run: |
+          mise exec -- gem install bundler --version 4.1.4 --no-document
+          mise exec -- bundle _4.1.4_ install
       - run: npm ci
       - run: bin/build-host
       - run: bin/ci
+  verification-image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3
+        with:
+          install: false
+          cache: false
+      - name: Build and verify the committed source offline
+        run: bin/verify-container HEAD
