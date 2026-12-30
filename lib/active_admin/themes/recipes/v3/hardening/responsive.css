@@ -21,3 +21,9 @@
     }
   }
 }
+
+/* Keep short labels intact. The collection already scrolls independently. */
+body:has(:where(#main-menu)) .paginated-collection-contents .data-table {
+  & td[data-column="name"] { min-inline-size: 9rem; }
+  & td[data-column="status"] { min-inline-size: 6.5rem; }
+}

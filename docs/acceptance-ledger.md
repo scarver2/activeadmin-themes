@@ -2,6 +2,18 @@
 
 # V3 Acceptance Ledger
 
+## December 30, 2026 · beta24 review
+
+The [V3 browser packet](evidence/v3-beta24/README.md) records 108 observations on recipe 3, including 72 surface captures, 16 interaction cases, six preference cases, six native zoom captures and eight login errors. The earlier 390px index broke short labels mid-word. Local scrolling now preserves readable name and status widths. Both inventory validators passed.
+
+The [clean image run](https://github.com/scarver2/activeadmin-themes/actions/runs/52796887897) covers the recipe and evidence commit `f70a615`. The package spec also checks that requiring the extracted gem in a new process leaves the host file inventory and CSS intact and loads neither Rails nor the ActiveAdmin application.
+
+The [Showcase explorer](evidence/v3-beta24/showcase.png) ran in an isolated consumer based on [bf40673](https://github.com/scarver2/activeadmin-react-showcase/commit/bf40673a85511fb338097be92843478984f79a3c), with Themes 0.2.0 pinned to `f70a615`, ActiveAdmin 4.0.0.beta24, Rails 8.1.4.1, Ruby 4.1.0 and Tailwind 4.3.3. The first run found one catalog assertion pinned to recipe 2. Updating the expectation to 3 yielded 800 passing examples, including installed-byte equality. Chrome passed both Showcase integration cases covering native tables, focus, React rendering and server fallback without JavaScript.
+
+These results apply to the recorded sources only. Full keyboard and touch review, additional engines, physical devices and final independent acceptance remain open. No deployment or Rodeo adoption is implied.
+
+## Historical checkpoint
+
 This reconciles [#13](https://github.com/scarver2/activeadmin-themes/issues/13),
 not a declaration that [#8](https://github.com/scarver2/activeadmin-themes/issues/8)
 or [#11](https://github.com/scarver2/activeadmin-themes/issues/11) is complete.

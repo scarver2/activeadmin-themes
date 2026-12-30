@@ -83,8 +83,13 @@ RSpec.describe "Built recipe package" do
       package.extract_files(File.join(directory, "unpacked"))
       output, status = Open3.capture2e(
         RbConfig.ruby, "-I#{directory}/unpacked/lib", "-e", <<~RUBY, chdir: directory
-          require "active_admin/themes/recipe"
           File.write("admin.css", '@import "tailwindcss";')
+          before = Dir.glob("**/*", File::FNM_DOTMATCH)
+          require "activeadmin-themes"
+          abort "loaded host runtime" if defined?(Rails) || defined?(ActiveAdmin::Application)
+          abort "created host files" unless Dir.glob("**/*", File::FNM_DOTMATCH) == before
+          abort "modified host CSS" unless File.read("admin.css") == '@import "tailwindcss";'
+          require "active_admin/themes/recipe"
           abort "wrong source" unless $LOADED_FEATURES.any? { |path| path.include?("unpacked/lib/active_admin/themes/recipe.rb") }
           ActiveAdmin::Themes.registry.each do |theme|
             recipe = ActiveAdmin::Themes::Recipe.new(root: Dir.pwd, entrypoint: "admin.css",

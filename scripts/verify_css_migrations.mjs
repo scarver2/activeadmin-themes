@@ -88,6 +88,12 @@ export function verify(composedPath) {
     }
   }`;
   additions.set("hardening/preferences", `${additions.get("hardening/preferences") || ""}\n${preferenceCorrection}`);
+  // Recipe 3 keeps short names and status labels readable in the local scroller.
+  const tableSizing = `body:has(:where(#main-menu)) .paginated-collection-contents .data-table {
+    & td[data-column="name"] { min-inline-size: 9rem; }
+    & td[data-column="status"] { min-inline-size: 6.5rem; }
+  }`;
+  additions.set("hardening/responsive", `${additions.get("hardening/responsive") || ""}\n${tableSizing}`);
   for (const part of core.manifest) {
     const expected = [core.sources[part], additions.get(part) || ""].filter(Boolean).join("\n");
     const actual = readFileSync(join(root, `lib/active_admin/themes/recipes/v3/${part}.css`), "utf8");
