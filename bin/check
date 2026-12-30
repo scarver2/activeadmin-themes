@@ -56,9 +56,9 @@ need() {
   return 127
 }
 
-check_rubocop() { bundle exec rubocop; }
-check_bundler_audit() { bundle exec bundler-audit check --update; }
-check_brakeman() { bundle exec brakeman --no-pager --quiet --exit-on-warn --exit-on-error; }
+check_rubocop() { mise exec -- bundle exec rubocop; }
+check_bundler_audit() { mise exec -- bundle exec bundler-audit check --update; }
+check_brakeman() { mise exec -- bundle exec brakeman --no-pager --quiet --exit-on-warn --exit-on-error; }
 
 check_semgrep() {
   need semgrep || return
