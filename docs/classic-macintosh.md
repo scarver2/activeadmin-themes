@@ -22,6 +22,15 @@ Original CSS draws every decoration. No Apple images, resources, logos, fonts, c
 
 Package tests install both studies outside the checkout and compare all bytes. Acceptance of [#44](https://github.com/scarver2/activeadmin-themes/issues/44) and [#45](https://github.com/scarver2/activeadmin-themes/issues/45) also requires an independent Showcase consumer, installed-source equality, desktop and narrow review, and JavaScript-disabled evidence.
 
+## Showcase screenshots
+
+The isolated Showcase consumer at `16ae5c4` used Themes `d7d7c3a`, ActiveAdmin beta24 (Ruby and npm), Rails 8.1.4.1 and Tailwind 4.3.3. Chrome 159 on macOS captured six synthetic accounts at a viewport height of 1000px. The narrow layout stacks the controls and scrolls the table locally. Without JavaScript, the narrow host header overlaps part of the breadcrumb.
+
+| Theme | Desktop | Narrow | Desktop without JS | Narrow without JS |
+| --- | --- | --- | --- | --- |
+| Mono | [1440px](evidence/classic-macintosh/macintosh_mono-1440-js.png) | [390px](evidence/classic-macintosh/macintosh_mono-390-js.png) | [1440px](evidence/classic-macintosh/macintosh_mono-1440-no-js.png) | [390px](evidence/classic-macintosh/macintosh_mono-390-no-js.png) |
+| Color | [1440px](evidence/classic-macintosh/macintosh_color-1440-js.png) | [390px](evidence/classic-macintosh/macintosh_color-390-js.png) | [1440px](evidence/classic-macintosh/macintosh_color-1440-no-js.png) | [390px](evidence/classic-macintosh/macintosh_color-390-no-js.png) |
+
 —
 Stan Carver II
 Made in Texas 🤠
