@@ -1,0 +1,17 @@
+/* lib/active_admin/themes/recipes/macintosh_color/components/navigation.css */
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-screen-header, body[data-activeadmin-theme="macintosh_color"] .macintosh-color-navigation, body[data-activeadmin-theme="macintosh_color"] .macintosh-color-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.25rem;
+  padding: 0.35rem 0.85rem;
+  background: var(--macintosh-color-paper);
+  border-bottom: 1px solid var(--macintosh-color-ink);
+}
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-screen-header, body[data-activeadmin-theme="macintosh_color"] .macintosh-color-footer { justify-content: space-between; font-size: 0.8125rem; }
+body[data-activeadmin-theme="macintosh_color"] .macintosh-color-navigation {
+  gap: 0;
+  font-weight: 650;
+  & a { padding: 0.35rem 0.65rem; text-decoration: none; }
+  & a:hover, & a:focus-visible { background: var(--macintosh-color-selected); color: var(--macintosh-color-highlight); }
+}

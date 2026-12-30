@@ -1,0 +1,24 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/components/launchers.css */
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-launcher-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  justify-content: flex-end;
+  & p { background: var(--macintosh-mono-paper); padding: 0.2rem 0.4rem; font-size: 0.75rem; }
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-launcher {
+  display: grid;
+  justify-items: center;
+  gap: 0.25rem;
+  & span { background: var(--macintosh-mono-paper); padding-inline: 0.25rem; }
+  & .macintosh-mono-launcher-art {
+    width: 1.65rem;
+    height: 2rem;
+    border: 2px solid var(--macintosh-mono-ink);
+    box-shadow: 2px 2px var(--macintosh-mono-ink);
+    background: repeating-linear-gradient(var(--macintosh-mono-edge) 0 1px, transparent 1px 4px) content-box, var(--macintosh-mono-paper);
+    padding: 0.35rem 0.2rem;
+  }
+}

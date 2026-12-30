@@ -1,0 +1,20 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/foundation/base.css */
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-workspace {
+  background: var(--macintosh-mono-desk);
+  border: 1px solid var(--macintosh-mono-ink);
+  color: var(--macintosh-mono-ink);
+  color-scheme: light;
+  font: 0.9375rem/1.35 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+  & a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+  & :is(a, button, input, select, summary, [tabindex]):focus-visible {
+    outline: 3px solid var(--macintosh-mono-ink);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px var(--macintosh-mono-paper);
+  }
+  & ::selection { color: var(--macintosh-mono-highlight); background: var(--macintosh-mono-selected); }
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-workspace {
+  background-image: repeating-conic-gradient(#000 0 25%, transparent 0 50%);
+  background-size: 2px 2px;
+}

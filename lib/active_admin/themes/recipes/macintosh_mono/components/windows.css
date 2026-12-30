@@ -1,0 +1,28 @@
+/* lib/active_admin/themes/recipes/macintosh_mono/components/windows.css */
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-window {
+  min-width: 0;
+  background: var(--macintosh-mono-paper);
+  border: 1px solid var(--macintosh-mono-ink);
+  box-shadow: 2px 2px var(--macintosh-mono-ink);
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-window-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  padding: 0.25rem 0.5rem;
+  border-bottom: 1px solid var(--macintosh-mono-ink);
+  &::before, &::after {
+    content: "";
+    flex: 1;
+    height: 0.8125rem;
+    background: repeating-linear-gradient(var(--macintosh-mono-ink) 0 1px, transparent 1px 2px);
+  }
+}
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-window-content { padding: 0.85rem; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-window-actions { margin-block-start: 0.75rem; text-align: end; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-wide-window { grid-column: 1 / -1; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-side-window .macintosh-mono-window-content { padding: 1rem; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-side-window { outline: 1px solid var(--macintosh-mono-ink); outline-offset: -4px; }
+body[data-activeadmin-theme="macintosh_mono"] .macintosh-mono-primary-window { border-radius: 0.25rem 0.25rem 0 0; }

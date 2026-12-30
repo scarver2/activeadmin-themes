@@ -124,6 +124,26 @@ module ActiveAdmin
         def self.source: () -> String
       end
 
+      module MacintoshColor
+        SKIN_PARTS: Array[String]
+        COMPOSITION_PARTS: Array[String]
+        PARTS: Array[String]
+        SKIN_MANIFEST: StylesheetManifest
+        COMPOSITION_MANIFEST: StylesheetManifest
+
+        def self.source: () -> String
+      end
+
+      module MacintoshMono
+        SKIN_PARTS: Array[String]
+        COMPOSITION_PARTS: Array[String]
+        PARTS: Array[String]
+        SKIN_MANIFEST: StylesheetManifest
+        COMPOSITION_MANIFEST: StylesheetManifest
+
+        def self.source: () -> String
+      end
+
       module VideoToaster4000
         SKIN_PARTS: Array[String]
         COMPOSITION_PARTS: Array[String]
@@ -194,6 +214,22 @@ module ActiveAdmin
     end
 
     module HaikuBeta6
+      SLOTS: Hash[Symbol, String]
+      SKIN: Skin
+      COMPOSITION: Composition
+
+      def self.theme: () -> Theme
+    end
+
+    module MacintoshColor
+      SLOTS: Hash[Symbol, String]
+      SKIN: Skin
+      COMPOSITION: Composition
+
+      def self.theme: () -> Theme
+    end
+
+    module MacintoshMono
       SLOTS: Hash[Symbol, String]
       SKIN: Skin
       COMPOSITION: Composition
