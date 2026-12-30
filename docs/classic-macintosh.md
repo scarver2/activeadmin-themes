@@ -24,7 +24,7 @@ Package tests install both studies outside the checkout and compare all bytes. A
 
 ## Showcase screenshots
 
-The isolated Showcase consumer at `16ae5c4` used Themes `d7d7c3a`, ActiveAdmin beta24 (Ruby and npm), Rails 8.1.4.1 and Tailwind 4.3.3. Chrome 159 on macOS captured six synthetic accounts at a viewport height of 1000px. The narrow layout stacks the controls and scrolls the table locally. Without JavaScript, the narrow host header overlaps part of the breadcrumb.
+The isolated Showcase consumer at `7fb0e79` used Themes `e21d23b`, ActiveAdmin beta24 (Ruby and npm), Rails 8.1.4.1 and Tailwind 4.3.3. Chrome 159 on macOS captured six synthetic accounts at a viewport height of 1000px. The narrow layout stacks the controls and scrolls the table locally. Without JavaScript, the narrow host header overlaps part of the breadcrumb.
 
 | Theme | Desktop | Narrow | Desktop without JS | Narrow without JS |
 | --- | --- | --- | --- | --- |
