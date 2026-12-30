@@ -1,0 +1,20 @@
+/* lib/active_admin/themes/recipes/c64_geos/hardening/responsive.css */
+@container (max-width: 58rem) {
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-workspace-grid { grid-template-columns: minmax(0, 1fr); }
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-side-window { margin-block-start: 0; }
+}
+@container (max-width: 42rem) {
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-workspace > div { grid-template-columns: minmax(0, 1fr); padding: 0.8rem 0.75rem 0; gap: 0.8rem; }
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-workspace-grid { grid-area: auto; }
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-launcher-group {
+    grid-area: auto;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    & p { width: 100%; }
+  }
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-footer { margin-inline: -0.75rem; }
+}
+@media (pointer: coarse) {
+  body[data-activeadmin-theme="c64_geos"] .c64-geos-workspace :is(.c64-geos-actions > *, .c64-geos-navigation a, select, summary) { min-height: 44px; }
+}

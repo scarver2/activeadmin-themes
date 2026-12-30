@@ -1,0 +1,18 @@
+/* lib/active_admin/themes/recipes/c64_geos/foundation/base.css */
+body[data-activeadmin-theme="c64_geos"] .c64-geos-workspace {
+  color-scheme: light;
+  background: var(--c64-geos-desk);
+  color: var(--c64-geos-ink);
+  font: 0.9375rem/1.4 var(--c64-geos-type);
+  border: 2px solid var(--c64-geos-edge);
+  overflow-wrap: anywhere;
+  container-type: inline-size;
+
+  & a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+  & :is(a, input, button, select, summary, [tabindex]):focus-visible {
+    outline: 3px solid var(--c64-geos-focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 6px var(--c64-geos-paper);
+  }
+  & ::selection { background: var(--c64-geos-select); color: white; }
+}

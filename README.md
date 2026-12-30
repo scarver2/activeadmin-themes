@@ -8,6 +8,8 @@ Explicit, inspectable visual theme recipes for ActiveAdmin 4.
 
 ## Status
 
+Install the [Commodore 64 GEOS study](docs/c64-geos.md) with the `c64_geos` recipe key.
+
 Requiring `activeadmin-themes` does **not** restyle a Rails application. Hosts explicitly install a recipe, own the resulting CSS file, and add its import to their existing Tailwind entrypoint.
 
 The source currently identifies as `0.2.0`. No gem release has been published.
