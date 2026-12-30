@@ -5,6 +5,9 @@ source "https://rubygems.org"
 
 gemspec
 
+# Keep the test host in sync with @activeadmin/activeadmin in package.json.
+gem "activeadmin", "4.0.0.beta24"
+
 gem "bundler-audit", "~> 0.9"
 gem "capybara", "~> 3.40"
 gem "guard", "~> 2.19"
