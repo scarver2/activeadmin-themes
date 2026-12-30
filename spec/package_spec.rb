@@ -88,7 +88,7 @@ RSpec.describe "Built recipe package" do
           abort "wrong source" unless $LOADED_FEATURES.any? { |path| path.include?("unpacked/lib/active_admin/themes/recipe.rb") }
           ActiveAdmin::Themes.registry.each do |theme|
             recipe = ActiveAdmin::Themes::Recipe.new(root: Dir.pwd, entrypoint: "admin.css",
-              active_admin_version: "4.0.0.beta22", key: theme.key)
+              active_admin_version: "4.0.0.beta24", key: theme.key)
             composed = theme.source
             abort "nondeterministic composition" unless theme.source == composed
             abort "install failed" unless recipe.install == :created && recipe.install == :identical
