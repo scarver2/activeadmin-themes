@@ -67,11 +67,12 @@ RSpec.describe "Built recipe package" do
       components/navigation components/launchers components/windows components/data components/forms
       surfaces/workspace hardening/responsive hardening/preferences
     ].map { |part| "lib/active_admin/themes/recipes/mercury_flight/#{part}.css" }
+    atari_st = haiku_beta6.map { |path| path.sub("haiku_beta6", "atari_st") }
     macintosh = %w[macintosh_mono macintosh_color].flat_map do |key|
       haiku_beta6.map { |path| path.sub("haiku_beta6", key) }
     end
     v3 + bluebonnet + workbench + workbench2 + workbench3 + mui + amigaos4 + aros_zune + haiku_beta6 + c64_geos +
-      video_toaster + mercury_flight + macintosh
+      video_toaster + mercury_flight + macintosh + atari_st
   end
 
   # rubocop:disable-next RSpec/ExampleLength
@@ -82,7 +83,7 @@ RSpec.describe "Built recipe package" do
       package = Gem::Package.new(archive)
       recipes = "v3|texas_bluebonnet|workbench_13|workbench_2|workbench_3|mui|amigaos_4|aros_zune|haiku_beta6|" \
                 "c64_geos|" \
-                "video_toaster_4000|mercury_flight|macintosh_mono|macintosh_color"
+                "video_toaster_4000|mercury_flight|macintosh_mono|macintosh_color|atari_st"
       concern_files = package.contents.grep(%r{\Alib/active_admin/themes/recipes/(?:#{recipes})/.*\.css\z})
       expect(concern_files).to match_array(packaged_concerns)
       package.extract_files(File.join(directory, "unpacked"))

@@ -1,0 +1,11 @@
+/* lib/active_admin/themes/recipes/atari_st/foundation/tokens.css */
+body[data-activeadmin-theme="atari_st"] {
+  --atari-st-desk: #00864b;
+  --atari-st-ink: #080c0a;
+  --atari-st-edge: #000;
+  --atari-st-paper: #fff;
+  --atari-st-band: #e3e8e2;
+  --atari-st-select: #0c291e;
+  --atari-st-focus: #1829be;
+  --atari-st-type: ui-monospace, "Courier New", monospace;
+}

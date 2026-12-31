@@ -18,6 +18,7 @@
 - [MUI theme provenance and dedication](mui.md)
 - [AmigaOS 4 theme provenance](amigaos-4.md)
 - [AROS/Zune theme provenance](aros-zune.md)
+- [Atari ST GEM study](atari-st.md)
 - [Haiku R1/beta6 theme provenance](haiku-beta6.md)
 - [Classic Macintosh studies](classic-macintosh.md)
 - [Video Toaster 4000 theme provenance](video-toaster-4000.md)

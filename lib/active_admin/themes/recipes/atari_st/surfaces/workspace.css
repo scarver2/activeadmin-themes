@@ -1,0 +1,23 @@
+/* lib/active_admin/themes/recipes/atari_st/surfaces/workspace.css */
+body[data-activeadmin-theme="atari_st"] .atari-st-workspace > div {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  padding: 1.5rem 1.25rem 0;
+}
+body[data-activeadmin-theme="atari_st"] .atari-st-launcher-group { grid-column: 1; grid-row: 1; }
+body[data-activeadmin-theme="atari_st"] .atari-st-workspace-grid {
+  min-width: 0;
+  grid-column: 2;
+  grid-row: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 28%);
+  gap: 1.25rem;
+  align-items: start;
+}
+body[data-activeadmin-theme="atari_st"] .atari-st-footer {
+  grid-column: 1 / -1;
+  margin-inline: -1.25rem;
+  border-block-start: 1px solid var(--atari-st-edge);
+  border-block-end: 0;
+}

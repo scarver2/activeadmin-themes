@@ -1,0 +1,20 @@
+/* lib/active_admin/themes/recipes/atari_st/hardening/responsive.css */
+@container (max-width: 58rem) {
+  body[data-activeadmin-theme="atari_st"] .atari-st-workspace-grid { grid-template-columns: minmax(0, 1fr); }
+  body[data-activeadmin-theme="atari_st"] .atari-st-side-window { margin-block-start: 0; }
+}
+@container (max-width: 42rem) {
+  body[data-activeadmin-theme="atari_st"] .atari-st-workspace > div { grid-template-columns: minmax(0, 1fr); padding: 0.8rem 0.75rem 0; gap: 0.8rem; }
+  body[data-activeadmin-theme="atari_st"] .atari-st-workspace-grid { grid-area: auto; }
+  body[data-activeadmin-theme="atari_st"] .atari-st-launcher-group {
+    grid-area: auto;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 0.8rem;
+    & p { width: 100%; }
+  }
+  body[data-activeadmin-theme="atari_st"] .atari-st-footer { margin-inline: -0.75rem; }
+}
+@media (pointer: coarse) {
+  body[data-activeadmin-theme="atari_st"] .atari-st-workspace :is(.atari-st-actions > *, .atari-st-navigation a, select, summary) { min-height: 44px; }
+}

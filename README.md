@@ -45,6 +45,8 @@ The catalog also includes `:texas_bluebonnet`, the first full theme built on the
 
 [`:c64_geos`](docs/c64-geos.md) frames a folded directory with a cyan command strip and a right-hand device column.
 
+[`:atari_st`](docs/atari-st.md) pairs a green desktop with monospaced lists and diamond window rails.
+
 ```bash
 bundle exec rake 'activeadmin_themes:install[texas_bluebonnet,app/assets/stylesheets/active_admin.css]'
 bundle exec rake 'activeadmin_themes:install[workbench_13,app/assets/stylesheets/active_admin.css]'

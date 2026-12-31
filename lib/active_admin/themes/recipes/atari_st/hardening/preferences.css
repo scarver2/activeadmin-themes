@@ -1,0 +1,19 @@
+/* lib/active_admin/themes/recipes/atari_st/hardening/preferences.css */
+@media (prefers-reduced-motion: reduce) {
+  body[data-activeadmin-theme="atari_st"] .atari-st-workspace * { transition: none; animation: none; scroll-behavior: auto; }
+}
+@media (forced-colors: active) {
+  body[data-activeadmin-theme="atari_st"] .atari-st-workspace {
+    --atari-st-ink: CanvasText;
+    --atari-st-edge: CanvasText;
+    --atari-st-focus: Highlight;
+    --atari-st-select: Highlight;
+    --atari-st-paper: Canvas;
+    --atari-st-desk: Canvas;
+    --atari-st-band: ButtonFace;
+    background: Canvas;
+    color: CanvasText;
+  }
+  body[data-activeadmin-theme="atari_st"] .atari-st-data-table tbody tr:focus-within { outline: 2px solid Highlight; outline-offset: -2px; }
+  body[data-activeadmin-theme="atari_st"] .atari-st-actions .atari-st-primary-action { border: 3px double ButtonText; }
+}

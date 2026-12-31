@@ -3,6 +3,7 @@
 
 require "active_admin/themes/amigaos_4"
 require "active_admin/themes/aros_zune"
+require "active_admin/themes/atari_st"
 require "active_admin/themes/c64_geos"
 require "active_admin/themes/composition"
 require "active_admin/themes/haiku_beta6"
@@ -26,7 +27,7 @@ module ActiveAdmin
   module Themes
     THEME_BUILDERS = [
       V3, TexasBluebonnet, Workbench13, Workbench2, Workbench3, Mui, AmigaOS4, AROSZune, HaikuBeta6, C64Geos,
-      VideoToaster4000, MercuryFlight, MacintoshMono, MacintoshColor
+      VideoToaster4000, MercuryFlight, MacintoshMono, MacintoshColor, AtariSt
     ].freeze
 
     def self.registry
