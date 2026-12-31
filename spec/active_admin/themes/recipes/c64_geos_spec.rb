@@ -34,6 +34,9 @@ RSpec.describe ActiveAdmin::Themes::Recipes::C64Geos do
     expect(selector[1].scan(/\[type="([^"]+)"\]/).flatten).to match_array(
       %w[text search email url tel password number date datetime-local month week time]
     )
+  end
+
+  it "styles untyped inputs without matching all non-submit controls" do
     expect(theme.source).to include("& input:not([type])")
     expect(theme.source).not_to include('input:not([type="submit"])')
   end
