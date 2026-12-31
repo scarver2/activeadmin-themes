@@ -4,7 +4,10 @@ body[data-activeadmin-theme="c64_geos"] .c64-geos-form {
   gap: 0.65rem;
   margin-top: 0.75rem;
   & label { font-weight: 700; }
-  & select, & input:not([type="submit"]) {
+  & select,
+  & input:not([type]),
+  & input:is([type="text"], [type="search"], [type="email"], [type="url"], [type="tel"], [type="password"],
+    [type="number"], [type="date"], [type="datetime-local"], [type="month"], [type="week"], [type="time"]) {
     min-width: 0;
     width: 100%;
     background: var(--c64-geos-paper);
