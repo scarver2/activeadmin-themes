@@ -1,0 +1,818 @@
+{
+  "schema_version": 1,
+  "source_sha": "213cc554ca2bd564b73028c0a40b23459a90c706",
+  "browser": "firefox 162.0.1",
+  "operating_system": "macOS 27.3.1",
+  "captured_at": "2026-12-31T20:48:12.225Z",
+  "build_command": "mise exec -- npm ci && bin/build-host && bin/host-assets && PORT=4319 bin/host",
+  "cases": [
+    {
+      "id": "390-light-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-dashboard.png",
+        "sha256": "31a74452de31f9d18369ff3b3a6532e5d2212ca2835f1dc6ce01a9cd137b72ea"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-show.png",
+        "sha256": "c36d13370f3ad46c4dfa1f9ff027ef5dca2f6eb3958185ea1e7b436b92793a7e"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-edit.png",
+        "sha256": "7b9721217c18dd46103340190523468e002579d4101ba2dab3cae5e6f25d8028"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-index.png",
+        "sha256": "785e3c446972b33d78345be7a7e3b663a176432410805eef4bf15ffa38aa0796"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-empty.png",
+        "sha256": "647fad3db8c4f87fe26b38e88975bc85df28cb26876a1b184ebf2686aae0b28f"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-long.png",
+        "sha256": "afb1a497b8fa9d9f871a595bc1b15d487df13bf78eec77fe6afe7efef22e2e1a"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-new.png",
+        "sha256": "4fa1e00a70650a1523407c0e52c8687e87c6990416b2bd6a1d8ba3ac64ba6836"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-validation.png",
+        "sha256": "cc71ed1de22e576515200870e3e269e540ce1061f6434f82e65b48851b53eac2"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-matrix-login.png",
+        "sha256": "c6150ae089e71ec291fdc53b274badbac3961364fb7cbdc15b3fffc81c87428e"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-light-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "light",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-light-extra-rejected.png",
+        "sha256": "121f86cf22f18924112233347dd4ee2eddea828e66ae22760c4453315721be09"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-dashboard.png",
+        "sha256": "ae31c8d9c23cdb651eef5de7d23a6ad383e62b3b3a57d1b76749c3029d107205"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-show.png",
+        "sha256": "43a2d3af047fc4a2d4dba6f2c71a2b3bad3eedff281a494d11ae7cd0605ada33"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-edit.png",
+        "sha256": "fdbfff73a89ad51743ef78876e2b9c0ca216a825c7ce5598c49afac95c595ea1"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-index.png",
+        "sha256": "9ba27d1e543bad0ac8c29303000fd96c70f3c95938554e9802c7dc1f83a7de22"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-empty.png",
+        "sha256": "b3033fa1701a5c719c8f9413ca4c44bc1eb5aeb8da080ab166090c0a605e3d26"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-long.png",
+        "sha256": "e0cc1a7d3f58ad48a39c9d17ae83807bee530828e0b74854dc82c5719243a3e2"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-new.png",
+        "sha256": "c420d1dae6b039a617ccc47cb37bc19daa442c6126389858110ba8f35924fa02"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-validation.png",
+        "sha256": "7f899860eeeddef8e9c1b1f3e4d7769e130be0310ec435bfebe3e921695f7727"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-matrix-login.png",
+        "sha256": "53983d2217b4296854315687e08ea1d82192672fb5227f9d3063e5b10fa79fe8"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-light-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "light",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-light-extra-rejected.png",
+        "sha256": "6db7cb63b2d6602eb51d70046b7416024f5ade74685f0c2c39a9b70288c722f1"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-dashboard.png",
+        "sha256": "dab512d9d1ba9abed3b3e63e2d090c0897e3d052517ef774acfd99b14edf30a7"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-show.png",
+        "sha256": "b701fc0d0ccd04a6388adea7e99440d2027ca8183f2727786330d37a4bfb32bf"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-edit.png",
+        "sha256": "e2b378968dc0ef43a1f24a3d39d09875e22621fbee8212927be235035663b830"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. Table scroll width 364px. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-index.png",
+        "sha256": "35cafa196c3b3af2840be4863dd38e0e7edcb0f0b1907dfec2d69b02041f2e35"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-empty.png",
+        "sha256": "9399e71f47a6fee7687a99ccacfa717cd3f835c322a2489af948a9c7e08b14d3"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-long.png",
+        "sha256": "4421fb3df0feaa4f8f4b815d60552d5770bcfb38b26812e652cea4dc734d9ea1"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-new.png",
+        "sha256": "25476996256232f4278dddc05be3af3bbeb76c33f1e07e7d53a7f8e483c7d7cc"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-validation.png",
+        "sha256": "940de16988bd7d60bf8a132bcfde6f4abd0bb98898e78cae436a929e7f4f316c"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-matrix-login.png",
+        "sha256": "6ed57b25c37857b7c12eea1bf309901dfbdd2727d1b517a5f48bbfc07173e9c5"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "390-dark-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 390px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "390-dark-extra-rejected.png",
+        "sha256": "bb23af364bd2f638064b5838d64820bde5f3dcd632b0b14f7f68fedbdfa318b9"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-dashboard",
+      "kind": "matrix",
+      "surface": "dashboard",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-dashboard.png",
+        "sha256": "dc2ebab4dc9eb65492d3537a4642c4caa3ca51e612d762a031b03766640812dd"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-show",
+      "kind": "matrix",
+      "surface": "show",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-show.png",
+        "sha256": "bb5e4dc08425ebdf41ec01421bde8d8995a90463ba359c12e000e846f52318e4"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-edit",
+      "kind": "matrix",
+      "surface": "edit",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/45/edit",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-edit.png",
+        "sha256": "0c0bf5929eb38e500f4331b373d5befc5acbc3a16abc9976bd3c6bf4463a9467"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-index",
+      "kind": "matrix",
+      "surface": "index",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. Table scroll width 864px. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-index.png",
+        "sha256": "f1aad46b7f04db106a6477a54229418a44d39f018e90e1d00721dd93454bc4b6"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-empty",
+      "kind": "matrix",
+      "surface": "empty",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=no-synthetic-match",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-empty.png",
+        "sha256": "5bd236374c7658d0592c9f4461333d12a8db4413a7df4bd60262d2ef6e309cc2"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-long",
+      "kind": "matrix",
+      "surface": "long",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products?q[name_eq]=SYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETICSYNTHETIC",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-long.png",
+        "sha256": "8335522e58d7ed3ead685d8404df8e2cfd8f5bfd6b4de8c9e0adedae1f736c9e"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-new",
+      "kind": "matrix",
+      "surface": "new",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products/new",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-new.png",
+        "sha256": "5d0b1a4670aa661f9b94d7c732ecaaa04bc66f31d8ce6c9ac3c963cb5b20af28"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-validation",
+      "kind": "matrix",
+      "surface": "validation",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/admin/products",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-validation.png",
+        "sha256": "3dcd18646c52fbaae1a826aa7bb75af3116e1f0ef59638f7a819823a425f8e6a"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-matrix-login",
+      "kind": "matrix",
+      "surface": "login",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-matrix-login.png",
+        "sha256": "655110c158e91a979de44427476969541f42a751de9693b8597d753e17714770"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    },
+    {
+      "id": "1440-dark-extra-rejected",
+      "kind": "extra",
+      "surface": "rejected",
+      "palette": "dark",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "route": "/login",
+      "zoom_percent": 100,
+      "status": "pass",
+      "observation": "Document width 1440px. Module entries 1. No document overflow.",
+      "screenshot": {
+        "path": "1440-dark-extra-rejected.png",
+        "sha256": "85ae05cf2185596a30710cd039b93d0d07e04fe1ed88c77d7d3d24b47ec9fdb3"
+      },
+      "reviewed_by": "Codex, browser measurements and contact sheets"
+    }
+  ],
+  "errors": [],
+  "assets": {
+    "/assets/active_admin-bedca3cd.css": [
+      200,
+      "text/css"
+    ],
+    "/assets/flowbite-5f2dd996.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/rails_ujs_esm-5185c64b.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin-14c89a47.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/has_many-7c74ccf7.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/batch_actions-7a1242fe.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/dark_mode_toggle-b8626080.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/filters-08423b25.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/main_menu-5c23ecf4.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/utils/dom-720c5461.js": [
+      200,
+      "text/javascript"
+    ],
+    "/assets/active_admin/features/per_page-77525d22.js": [
+      200,
+      "text/javascript"
+    ]
+  },
+  "fixture": "45 deterministic synthetic products, browser clock 2026-12-30T12:00:00Z."
+}
