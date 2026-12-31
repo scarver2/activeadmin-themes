@@ -1,0 +1,43 @@
+/* lib/active_admin/themes/recipes/c64_geos/components/forms.css */
+body[data-activeadmin-theme="c64_geos"] .c64-geos-form {
+  display: grid;
+  gap: 0.65rem;
+  margin-top: 0.75rem;
+  & label { font-weight: 700; }
+  & select,
+  & input:not([type]),
+  & input:is([type="text"], [type="search"], [type="email"], [type="url"], [type="tel"], [type="password"],
+    [type="number"], [type="date"], [type="datetime-local"], [type="month"], [type="week"], [type="time"]) {
+    min-width: 0;
+    width: 100%;
+    background: var(--c64-geos-paper);
+    color: var(--c64-geos-ink);
+    border: 1px solid;
+    border-radius: 0;
+    padding: 0.45rem;
+    appearance: auto;
+  }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-help { font-size: 0.8125rem; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-actions { display: flex; flex-wrap: wrap; justify-content: end; gap: 0.9rem; padding: 0.5rem 0; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-actions :is(.c64-geos-primary-action, .c64-geos-secondary-action) {
+  display: inline-grid;
+  place-items: center;
+  background: var(--c64-geos-paper);
+  color: var(--c64-geos-ink);
+  cursor: pointer;
+  border: 1px solid;
+  border-radius: 0;
+  font-weight: bold;
+  padding: 0.35rem 0.85rem;
+  text-decoration: none;
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-actions .c64-geos-primary-action {
+  background: var(--c64-geos-band);
+  border: 2px solid;
+  box-shadow: 2px 2px var(--c64-geos-edge);
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-actions :is(a, input):is(:active, :focus-visible) {
+  color: white;
+  background: var(--c64-geos-select);
+}

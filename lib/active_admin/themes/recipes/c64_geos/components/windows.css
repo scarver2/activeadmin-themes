@@ -1,0 +1,47 @@
+/* lib/active_admin/themes/recipes/c64_geos/components/windows.css */
+body[data-activeadmin-theme="c64_geos"] .c64-geos-window {
+  min-width: 0;
+  background: var(--c64-geos-paper);
+  border: 2px solid var(--c64-geos-edge);
+  box-shadow: 4px 4px var(--c64-geos-edge);
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-window-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  border-bottom: 1px solid var(--c64-geos-ink);
+  padding: 0.25rem 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  &::before, &::after { content: ""; }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-window-content { padding: 0.8rem; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-window-actions { margin-block-start: 0.75rem; font-size: 0.875rem; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-wide-window { grid-column: 1 / -1; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-side-window .c64-geos-window-content { padding: 1rem; }
+
+body[data-activeadmin-theme="c64_geos"] .c64-geos-window-header {
+  &::before, &::after {
+    flex: 1;
+    height: 0.85rem;
+    background: repeating-linear-gradient(var(--c64-geos-ink) 0 1px, transparent 1px 3px);
+  }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-primary-window {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 auto;
+    width: 2rem;
+    height: 2rem;
+    background: linear-gradient(135deg, transparent 47%, var(--c64-geos-edge) 47% 53%, var(--c64-geos-band) 53%);
+    border-block-end: 2px solid;
+    border-inline-end: 2px solid;
+    pointer-events: none;
+  }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-window-actions { padding-inline-end: 2rem; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-side-window { border: 5px double var(--c64-geos-edge); }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-side-window .c64-geos-window-header { background: var(--c64-geos-band); }

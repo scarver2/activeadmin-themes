@@ -43,6 +43,8 @@ The catalog also includes `:texas_bluebonnet`, the first full theme built on the
 
 `:mercury_flight` translates Sheriff's preserved Mercury Flight campaign-operations theme into an original oxblood, paper, charcoal, and signal-coral composition. It preserves compact navigation, dense campaign data, contextual tools, and direct actions without redistributing the reference corpus's images, fonts, icon font, source, markup, names, data, or behavior.
 
+[`:c64_geos`](docs/c64-geos.md) frames a folded directory with a cyan command strip and a right-hand device column.
+
 ```bash
 bundle exec rake 'activeadmin_themes:install[texas_bluebonnet,app/assets/stylesheets/active_admin.css]'
 bundle exec rake 'activeadmin_themes:install[workbench_13,app/assets/stylesheets/active_admin.css]'

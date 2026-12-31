@@ -1,0 +1,32 @@
+/* lib/active_admin/themes/recipes/c64_geos/components/data.css */
+body[data-activeadmin-theme="c64_geos"] .c64-geos-data-region {
+  overflow-x: auto;
+  border-block: 1px solid var(--c64-geos-edge);
+  scrollbar-color: var(--c64-geos-ink) var(--c64-geos-paper);
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-data-table {
+  width: 100%;
+  min-width: 31rem;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+  & caption { padding: 0.4rem; text-align: start; }
+  & th, & td { padding: 0.38rem 0.55rem; text-align: start; }
+  & thead { background: var(--c64-geos-band); border-block: 1px solid var(--c64-geos-edge); }
+  & tbody tr:is(:hover, :focus-within) { color: white; background: var(--c64-geos-select); }
+  & tbody th a { display: inline-block; }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-status { padding: 0 0 0.45rem; font-size: 0.875rem; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-status-tag { font-size: 0.8125rem; font-weight: bold; }
+
+body[data-activeadmin-theme="c64_geos"] .c64-geos-data-table tbody th::before {
+  content: "";
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.9rem;
+  border: 1px solid currentColor;
+  margin-inline-end: 0.4rem;
+  background: linear-gradient(45deg, transparent 72%, currentColor 72%);
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-status { border-bottom: 3px double; font-weight: 600; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-status-tag { border: 1px solid; padding-inline: 0.35rem; }

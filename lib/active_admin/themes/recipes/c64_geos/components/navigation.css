@@ -1,0 +1,34 @@
+/* lib/active_admin/themes/recipes/c64_geos/components/navigation.css */
+body[data-activeadmin-theme="c64_geos"] .c64-geos-screen-header,
+body[data-activeadmin-theme="c64_geos"] .c64-geos-footer,
+body[data-activeadmin-theme="c64_geos"] .c64-geos-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.875rem;
+  background: var(--c64-geos-paper);
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-screen-header { border-block-end: 1px solid var(--c64-geos-edge); }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-footer { border-block-start: 1px solid var(--c64-geos-edge); }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-navigation {
+  border-block-end: 2px solid var(--c64-geos-edge);
+  justify-content: start;
+  padding-block: 0;
+  gap: 0;
+
+  & a { display: grid; align-items: center; padding: 0.3rem 0.8rem; font-weight: 700; text-decoration: none; }
+  & a:is(:hover, :focus-visible) { background: var(--c64-geos-ink); color: var(--c64-geos-paper); }
+}
+
+body[data-activeadmin-theme="c64_geos"] .c64-geos-screen-header,
+body[data-activeadmin-theme="c64_geos"] .c64-geos-footer { background: var(--c64-geos-band); font-weight: 600; }
+body[data-activeadmin-theme="c64_geos"] .c64-geos-navigation {
+  width: fit-content;
+  max-width: 100%;
+  padding-inline: 0;
+  border-inline-end: 2px solid var(--c64-geos-edge);
+  & a + a { border-inline-start: 1px solid var(--c64-geos-edge); }
+}

@@ -1,0 +1,40 @@
+/* lib/active_admin/themes/recipes/c64_geos/components/launchers.css */
+body[data-activeadmin-theme="c64_geos"] .c64-geos-launcher-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  padding-block: 0.4rem;
+  & p { color: white; text-align: center; font-size: 0.8rem; font-weight: bold; }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-launcher {
+  display: grid;
+  justify-items: center;
+  gap: 0.35rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  & span { padding: 0.05rem 0.25rem; background: var(--c64-geos-paper); }
+  & .c64-geos-launcher-art {
+    position: relative;
+    display: block;
+    width: 2.75rem;
+    height: 2.25rem;
+    border: 2px solid var(--c64-geos-ink);
+    box-shadow: 2px 2px var(--c64-geos-ink);
+  }
+  & .c64-geos-launcher-art::before,
+  & .c64-geos-launcher-art::after { content: ""; position: absolute; }
+}
+
+body[data-activeadmin-theme="c64_geos"] .c64-geos-launcher .c64-geos-launcher-art {
+  height: 2.75rem;
+  background: linear-gradient(90deg, var(--c64-geos-band) 75%, white 75%);
+  &::before { inset: 0 20% 58%; border: 2px solid; background: white; }
+  &::after { inset: 56% 12% 0; background: repeating-linear-gradient(white 0 4px, currentColor 4px 5px); border: 2px solid; }
+}
+body[data-activeadmin-theme="c64_geos"] .c64-geos-launcher:nth-child(2) .c64-geos-launcher-art {
+  width: 2rem;
+  background: white;
+  &::before { inset: 15% 12%; border: 0; background: repeating-linear-gradient(currentColor 0 2px, white 2px 6px); }
+  &::after { display: none; }
+}
