@@ -27,4 +27,14 @@ RSpec.describe ActiveAdmin::Themes::Recipes::AtariSt do
   it "supports browser preferences and a local keyboard scroll region" do
     expect(theme.source).to include("overflow-x: auto", "forced-colors", "prefers-reduced-motion", ":focus-visible")
   end
+
+  it "limits full-width input styling to text-like fields" do
+    selector = theme.source.match(/& input:is\(([^)]+)\)\s*\{/)
+    expect(selector).not_to be_nil
+    expect(selector[1].scan(/\[type="([^"]+)"\]/).flatten).to match_array(
+      %w[text search email url tel password number date datetime-local month week time]
+    )
+    expect(theme.source).to include("& input:not([type])")
+    expect(theme.source).not_to include('input:not([type="submit"])')
+  end
 end
